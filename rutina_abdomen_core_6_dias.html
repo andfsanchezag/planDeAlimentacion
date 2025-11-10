@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutina Abdomen y Core - 6 Días</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #27ae60;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            font-size: 2.8em;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.2em;
+        }
+        h2 {
+            color: #27ae60;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 2.2em;
+            border-left: 5px solid #27ae60;
+            padding-left: 20px;
+            background: linear-gradient(135deg, #e8f8f5 0%, #ffffff 100%);
+            padding: 15px 20px;
+            border-radius: 8px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            font-weight: 600;
+        }
+        .day-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border: 2px solid #dee2e6;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .exercise {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #27ae60;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .exercise-name {
+            font-size: 1.4em;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .exercise-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .detail-box {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .rest-note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #856404;
+        }
+        .info-box {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 40px 0;
+            box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+        }
+        .info-box h3 {
+            color: white;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .info-box ul {
+            margin-left: 20px;
+        }
+        .info-box li {
+            margin-bottom: 8px;
+        }
+        .muscle-group {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+        }
+        .back-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 15px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            .day-section {
+                padding: 20px;
+            }
+            .exercise-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 Rutina Abdomen y Core - 6 Días</h1>
+        <p class="subtitle">3 Días Abdomen | 3 Días Core | Definición y Fuerza</p>
+        
+        <div class="info-box">
+            <h3>📋 Instrucciones Generales</h3>
+            <ul>
+                <li><strong>Descanso entre series:</strong> 30-45 segundos</li>
+                <li><strong>Descanso entre ejercicios:</strong> 1 minuto</li>
+                <li><strong>Intensidad:</strong> Realizar cada ejercicio con control y técnica perfecta</li>
+                <li><strong>Progresión:</strong> Aumentar repeticiones o tiempo cuando puedas completar todas las series con facilidad</li>
+                <li><strong>Calentamiento:</strong> 5 minutos de movilidad y activación del core antes de comenzar</li>
+                <li><strong>Enfriamiento:</strong> 5 minutos de estiramiento suave al finalizar</li>
+                <li><strong>Frecuencia:</strong> Puede realizarse después del entrenamiento principal o en días separados</li>
+            </ul>
+        </div>
+
+        <!-- DÍA 1: ABDOMEN -->
+        <div class="day-section">
+            <h2>Día 1: Abdomen - Fuerza y Definición</h2>
+            <p><span class="muscle-group">Recto Abdominal</span><span class="muscle-group">Oblicuos</span><span class="muscle-group">Transverso</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Crunches con Peso</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Elevaciones de Piernas Colgado (Hanging Leg Raises)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Crunches Inversos (Reverse Crunches)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Russian Twists con Peso</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 20 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Bicicleta (Bicycle Crunches)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 20 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Abdominales con Rueda (Ab Wheel Rollout)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 2: CORE -->
+        <div class="day-section">
+            <h2>Día 2: Core - Estabilidad y Fuerza Funcional</h2>
+            <p><span class="muscle-group">Core Completo</span><span class="muscle-group">Estabilidad</span><span class="muscle-group">Fuerza Funcional</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Plancha (Plank)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Tiempo: 60-90 segundos</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Plancha Lateral (Side Plank)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Tiempo: 45-60 segundos por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Plancha con Elevación Alternada de Piernas (Plank Leg Raises)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12 por pierna</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Dead Bug</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Bird Dog</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Hollow Body Hold</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Tiempo: 30-45 segundos</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 3: ABDOMEN -->
+        <div class="day-section">
+            <h2>Día 3: Abdomen - Hipertrofia y Definición</h2>
+            <p><span class="muscle-group">Recto Abdominal</span><span class="muscle-group">Oblicuos</span><span class="muscle-group">Transverso</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Crunches con Piernas Elevadas (Leg Raise Crunches)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Elevaciones de Rodillas Colgado (Hanging Knee Raises)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Crunches con Toque de Talones (Heel Touch Crunches)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 20 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Obliques con Cable (Cable Crunch)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 15-20 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Mountain Climbers</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 30-40</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. V-Ups</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 4: CORE -->
+        <div class="day-section">
+            <h2>Día 4: Core - Rotación y Estabilidad Avanzada</h2>
+            <p><span class="muscle-group">Core Completo</span><span class="muscle-group">Rotación</span><span class="muscle-group">Estabilidad</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Plancha con Toque de Hombro (Plank Shoulder Taps)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 20 (10 por brazo)</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Plancha Lateral con Rotación (Side Plank Rotation)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Pallof Press</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Plancha con Rodillas al Pecho (Plank Knee to Elbow)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Turkish Get-Up (Solo con el Peso del Cuerpo)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 5 por lado</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. L-Sit Hold</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Tiempo: 20-30 segundos</div>
+                    <div class="detail-box">RPE: 9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 5: ABDOMEN -->
+        <div class="day-section">
+            <h2>Día 5: Abdomen - Intensidad Máxima</h2>
+            <p><span class="muscle-group">Recto Abdominal</span><span class="muscle-group">Oblicuos</span><span class="muscle-group">Transverso</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Crunches con Cable (Cable Crunch)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Elevaciones de Piernas en Banco (Bench Leg Raises)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Crunches con Rotación (Twisting Crunches)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 20 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Russian Twists con Peso</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 25 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Flutter Kicks</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 30-40</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Dragon Flag (Bandera del Dragón)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 8-12</div>
+                    <div class="detail-box">RPE: 9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 6: CORE -->
+        <div class="day-section">
+            <h2>Día 6: Core - Fuerza y Resistencia</h2>
+            <p><span class="muscle-group">Core Completo</span><span class="muscle-group">Fuerza</span><span class="muscle-group">Resistencia</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Plancha con Peso (Weighted Plank)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Tiempo: 60-90 segundos</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Plancha Lateral con Peso (Weighted Side Plank)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Tiempo: 45-60 segundos por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Plancha con Deslizamiento de Piernas (Plank Leg Slides)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12 por pierna</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Farmer's Walk (Caminata del Granjero)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Distancia: 20-30 metros</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Windmill (Molino de Viento)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10 por lado</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Hollow Body Rocks</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 20-30</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 30-45 segundos entre series</div>
+            </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 50px;">
+            <h3>💡 Consejos para Máxima Definición</h3>
+            <ul>
+                <li><strong>Control del Movimiento:</strong> Realiza cada ejercicio con control total, evitando el impulso</li>
+                <li><strong>Respiración:</strong> Exhala durante la contracción, inhala durante la relajación</li>
+                <li><strong>Progresión:</strong> Aumenta repeticiones, tiempo o peso gradualmente</li>
+                <li><strong>Consistencia:</strong> Realiza esta rutina 6 días a la semana para mejores resultados</li>
+                <li><strong>Nutrición:</strong> La definición abdominal se logra principalmente con déficit calórico y bajo porcentaje de grasa corporal</li>
+                <li><strong>Hidratación:</strong> Mantente bien hidratado para evitar calambres</li>
+                <li><strong>Descanso:</strong> Respeta los tiempos de descanso para mantener la intensidad</li>
+                <li><strong>Variación:</strong> Alterna entre días de abdomen y core para evitar sobrecarga</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="back-link">← Volver al Índice</a>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutina Push/Pull/Legs - 6 Días Hipertrofia</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #e74c3c;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            font-size: 2.8em;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.2em;
+        }
+        h2 {
+            color: #e74c3c;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 2.2em;
+            border-left: 5px solid #e74c3c;
+            padding-left: 20px;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+            padding: 15px 20px;
+            border-radius: 8px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            font-weight: 600;
+        }
+        .day-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border: 2px solid #dee2e6;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .exercise {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #3498db;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .exercise-name {
+            font-size: 1.4em;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .exercise-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .detail-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .rest-note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #856404;
+        }
+        .info-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 40px 0;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+        .info-box h3 {
+            color: white;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .info-box ul {
+            margin-left: 20px;
+        }
+        .info-box li {
+            margin-bottom: 8px;
+        }
+        .muscle-group {
+            display: inline-block;
+            background: #e74c3c;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+        .back-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 15px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            .day-section {
+                padding: 20px;
+            }
+            .exercise-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💪 Rutina Push/Pull/Legs - 6 Días</h1>
+        <p class="subtitle">Hipertrofia Máxima | Enfoque: Brazos y Piernas | Sistema Push/Pull/Legs</p>
+        
+        <div class="info-box">
+            <h3>📋 Instrucciones Generales</h3>
+            <ul>
+                <li><strong>Descanso entre series:</strong> 1 minuto (60 segundos)</li>
+                <li><strong>Descanso entre ejercicios:</strong> 2 minutos</li>
+                <li><strong>Intensidad:</strong> Usar peso que permita completar las repeticiones con buena forma</li>
+                <li><strong>Progresión:</strong> Aumentar peso cuando puedas hacer todas las repeticiones con facilidad</li>
+                <li><strong>Calentamiento:</strong> 5-10 minutos de cardio ligero + movilidad articular antes de cada sesión</li>
+                <li><strong>Enfriamiento:</strong> 5-10 minutos de estiramiento al finalizar</li>
+                <li><strong>Estructura:</strong> Push/Pull/Legs x2 (6 días) - Día 7: Descanso completo</li>
+            </ul>
+        </div>
+
+        <!-- DÍA 1: PUSH (PECHO, HOMBROS, TRÍCEPS) -->
+        <div class="day-section">
+            <h2>Día 1: Push - Pecho, Hombros y Tríceps</h2>
+            <p><span class="muscle-group">Pectorales</span><span class="muscle-group">Deltoides</span><span class="muscle-group">Tríceps</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Press de Banca con Barra (Bench Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 6-8</div>
+                    <div class="detail-box">RPE: 9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Press Inclinado con Mancuernas (Incline Dumbbell Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Aperturas con Mancuernas (Dumbbell Flyes)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 7-8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Press Militar con Barra (Overhead Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Elevaciones Laterales con Mancuernas (Lateral Raises)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Elevaciones Posteriores (Rear Delt Flyes)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">7. Fondos en Paralelas (Dips) - Enfocado en Tríceps</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">8. Extensiones de Tríceps con Barra (Tricep Pushdown)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">9. Extensiones de Tríceps Acostado (Lying Tricep Extension)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 2: PULL (ESPALDA, BÍCEPS) -->
+        <div class="day-section">
+            <h2>Día 2: Pull - Espalda y Bíceps</h2>
+            <p><span class="muscle-group">Dorsales</span><span class="muscle-group">Trapecios</span><span class="muscle-group">Romboides</span><span class="muscle-group">Bíceps</span><span class="muscle-group">Antebrazos</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Dominadas o Jalones al Pecho (Pull-ups / Lat Pulldown)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-12</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Remo con Barra (Barbell Row)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Remo con Mancuerna a Un Brazo (One-Arm Dumbbell Row)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 10-12 por brazo</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Remo T (T-Bar Row)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Jalones al Pecho con Agarre Cerrado (Close Grip Lat Pulldown)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Encogimientos de Hombros (Shrugs)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">7. Curl de Bíceps con Barra (Barbell Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">8. Curl con Mancuernas Alternado (Alternating Dumbbell Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12 por brazo</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">9. Curl Martillo (Hammer Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">10. Curl de Muñeca (Wrist Curl) - Antebrazos</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 7-8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 3: LEGS (PIERNAS COMPLETAS) -->
+        <div class="day-section">
+            <h2>Día 3: Legs - Piernas Completas (Riguroso)</h2>
+            <p><span class="muscle-group">Cuádriceps</span><span class="muscle-group">Isquiotibiales</span><span class="muscle-group">Glúteos</span><span class="muscle-group">Pantorrillas</span><span class="muscle-group">Aductores</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Sentadillas (Squats)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 5</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Peso Muerto Rumano (Romanian Deadlift)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Prensa de Piernas (Leg Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Extensiones de Cuádriceps (Leg Extension)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Curl de Piernas Acostado (Lying Leg Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Zancadas (Lunges) - Alternando</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12 por pierna</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">7. Hip Thrust (Empuje de Cadera)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">8. Elevación de Talones de Pie (Standing Calf Raise)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">9. Elevación de Talones Sentado (Seated Calf Raise)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 4: PUSH (PECHO, HOMBROS, TRÍCEPS) -->
+        <div class="day-section">
+            <h2>Día 4: Push - Pecho, Hombros y Tríceps</h2>
+            <p><span class="muscle-group">Pectorales</span><span class="muscle-group">Deltoides</span><span class="muscle-group">Tríceps</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Press de Banca Inclinado con Barra (Incline Bench Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Press de Banca Declinado (Decline Bench Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Press con Mancuernas en Banco Plano (Dumbbell Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Aperturas con Mancuernas Inclinado (Incline Flyes)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 7-8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Press Militar con Mancuernas (Dumbbell Overhead Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Elevaciones Laterales con Mancuernas (Lateral Raises)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">7. Elevaciones Frontales (Front Raises)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">8. Press Francés (French Press / Lying Tricep Extension)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">9. Extensiones de Tríceps por Encima de la Cabeza (Overhead Tricep Extension)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 5: PULL (ESPALDA, BÍCEPS) -->
+        <div class="day-section">
+            <h2>Día 5: Pull - Espalda y Bíceps</h2>
+            <p><span class="muscle-group">Dorsales</span><span class="muscle-group">Trapecios</span><span class="muscle-group">Romboides</span><span class="muscle-group">Bíceps</span><span class="muscle-group">Antebrazos</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Peso Muerto (Deadlift)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 6-8</div>
+                    <div class="detail-box">RPE: 9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Jalones al Pecho con Agarre Ancho (Wide Grip Lat Pulldown)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Remo con Barra (Barbell Row)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Remo con Cable Sentado (Seated Cable Row)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Remo con Mancuerna a Un Brazo (One-Arm Dumbbell Row)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12 por brazo</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Encogimientos de Hombros con Barra (Barbell Shrugs)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">7. Curl de Bíceps con Barra (Barbell Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">8. Curl en Banco Scott (Preacher Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">9. Curl Concentrado (Concentration Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12 por brazo</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">10. Curl de Muñeca Reverso (Reverse Wrist Curl) - Antebrazos</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 7-8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+        </div>
+
+        <!-- DÍA 6: LEGS (PIERNAS COMPLETAS) -->
+        <div class="day-section">
+            <h2>Día 6: Legs - Piernas Completas (Riguroso)</h2>
+            <p><span class="muscle-group">Cuádriceps</span><span class="muscle-group">Isquiotibiales</span><span class="muscle-group">Glúteos</span><span class="muscle-group">Pantorrillas</span><span class="muscle-group">Aductores</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">1. Sentadillas Frontales (Front Squats)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">2. Peso Muerto Rumano (Romanian Deadlift)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 8-10</div>
+                    <div class="detail-box">RPE: 8-9</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">3. Prensa de Piernas (Leg Press)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">4. Extensiones de Cuádriceps (Leg Extension)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">5. Curl de Piernas Acostado (Lying Leg Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">6. Curl de Piernas de Pie (Standing Leg Curl)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 12-15 por pierna</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">7. Zancadas Búlgaras (Bulgarian Split Squats)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 3</div>
+                    <div class="detail-box">Repeticiones: 10-12 por pierna</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">8. Hip Thrust (Empuje de Cadera)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 12-15</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">9. Elevación de Talones de Pie (Standing Calf Raise)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+
+            <div class="exercise">
+                <div class="exercise-name">10. Elevación de Talones Sentado (Seated Calf Raise)</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Series: 4</div>
+                    <div class="detail-box">Repeticiones: 15-20</div>
+                    <div class="detail-box">RPE: 8</div>
+                </div>
+                <div class="rest-note">⏱️ Descanso: 1 minuto entre series</div>
+            </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 50px;">
+            <h3>💡 Consejos para Máxima Hipertrofia</h3>
+            <ul>
+                <li><strong>Progresión de Carga:</strong> Aumenta el peso gradualmente cada semana cuando puedas completar todas las repeticiones con facilidad</li>
+                <li><strong>Técnica Perfecta:</strong> Prioriza la forma correcta sobre el peso. La técnica adecuada maximiza la activación muscular</li>
+                <li><strong>Rango de Repeticiones:</strong> Para hipertrofia, trabaja en rangos de 8-15 repeticiones con peso moderado-alto</li>
+                <li><strong>Descanso Adecuado:</strong> Respeta los 1 minuto entre series para mantener la intensidad y permitir recuperación parcial</li>
+                <li><strong>Nutrición:</strong> Consume suficiente proteína (1.6-2.2g por kg de peso) y calorías para soportar el crecimiento muscular</li>
+                <li><strong>Sueño:</strong> Duerme 7-9 horas diarias. El crecimiento muscular ocurre durante el descanso</li>
+                <li><strong>Hidratación:</strong> Mantente bien hidratado antes, durante y después del entrenamiento</li>
+                <li><strong>Día de Descanso:</strong> El día 7 es de descanso completo. Permite la recuperación y el crecimiento</li>
+                <li><strong>Piernas Rigurosas:</strong> Los días de piernas tienen mayor volumen (9-10 ejercicios) para maximizar la hipertrofia</li>
+                <li><strong>Brazos Completos:</strong> Todos los grupos musculares de brazos (bíceps, tríceps, antebrazos) se trabajan en cada sesión Pull/Push</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="back-link">← Volver al Índice</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutina Cardio - 6 Días</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #e67e22;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            font-size: 2.8em;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.2em;
+        }
+        h2 {
+            color: #e67e22;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 2.2em;
+            border-left: 5px solid #e67e22;
+            padding-left: 20px;
+            background: linear-gradient(135deg, #fff5e6 0%, #ffffff 100%);
+            padding: 15px 20px;
+            border-radius: 8px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+            font-weight: 600;
+        }
+        .day-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border: 2px solid #dee2e6;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .exercise {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #e67e22;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .exercise-name {
+            font-size: 1.4em;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .exercise-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .detail-box {
+            background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .rest-note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 12px 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #856404;
+        }
+        .info-box {
+            background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 40px 0;
+            box-shadow: 0 4px 15px rgba(230, 126, 34, 0.3);
+        }
+        .info-box h3 {
+            color: white;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .info-box ul {
+            margin-left: 20px;
+        }
+        .info-box li {
+            margin-bottom: 8px;
+        }
+        .cardio-type {
+            display: inline-block;
+            background: #e67e22;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .calorie-info {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #2e7d32;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(230, 126, 34, 0.3);
+        }
+        .back-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(230, 126, 34, 0.4);
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px 15px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.8em;
+            }
+            .day-section {
+                padding: 20px;
+            }
+            .exercise-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏃 Rutina Cardio - 6 Días</h1>
+        <p class="subtitle">Objetivo: ~500 Calorías en 50 Minutos | Variedad de Métodos</p>
+        
+        <div class="info-box">
+            <h3>📋 Instrucciones Generales</h3>
+            <ul>
+                <li><strong>Duración Total:</strong> 50 minutos por sesión</li>
+                <li><strong>Objetivo Calórico:</strong> ~500 calorías por sesión (varía según peso, intensidad y condición física)</li>
+                <li><strong>Calentamiento:</strong> 5 minutos de activación ligera antes de comenzar</li>
+                <li><strong>Enfriamiento:</strong> 5 minutos de caminata suave + estiramiento al finalizar</li>
+                <li><strong>Intensidad:</strong> Mantén un ritmo que te permita hablar pero con dificultad</li>
+                <li><strong>Hidratación:</strong> Bebe agua antes, durante y después del entrenamiento</li>
+                <li><strong>Monitoreo:</strong> Usa un monitor de frecuencia cardíaca o pulso para controlar la intensidad</li>
+                <li><strong>Progresión:</strong> Aumenta la intensidad o duración gradualmente cuando te sientas cómodo</li>
+            </ul>
+        </div>
+
+        <!-- DÍA 1: CARDIO ESTADO ESTABLE -->
+        <div class="day-section">
+            <h2>Día 1: Cardio Estado Estable - Correr</h2>
+            <p><span class="cardio-type">Aeróbico</span><span class="cardio-type">Resistencia</span><span class="cardio-type">Quema de Grasa</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">Rutina Completa</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Calentamiento: 5 min</div>
+                    <div class="detail-box">Cardio Principal: 40 min</div>
+                    <div class="detail-box">Enfriamiento: 5 min</div>
+                </div>
+                <div class="calorie-info">
+                    <strong>📊 Estructura:</strong><br>
+                    • <strong>Calentamiento (5 min):</strong> Caminata rápida o trote suave<br>
+                    • <strong>Cardio Principal (40 min):</strong> Correr a ritmo constante (70-75% FCM)<br>
+                    • <strong>Enfriamiento (5 min):</strong> Caminata suave + estiramientos<br><br>
+                    <strong>💡 Intensidad:</strong> Ritmo constante que puedas mantener durante los 40 minutos. Deberías poder mantener una conversación breve pero con dificultad.<br><br>
+                    <strong>🔥 Calorías Estimadas:</strong> 450-550 calorías (depende del peso y velocidad)
+                </div>
+            </div>
+        </div>
+
+        <!-- DÍA 2: HIIT -->
+        <div class="day-section">
+            <h2>Día 2: HIIT - Entrenamiento por Intervalos</h2>
+            <p><span class="cardio-type">HIIT</span><span class="cardio-type">Alta Intensidad</span><span class="cardio-type">Quema de Grasa</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">Rutina Completa</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Calentamiento: 5 min</div>
+                    <div class="detail-box">HIIT: 30 min</div>
+                    <div class="detail-box">Enfriamiento: 5 min</div>
+                </div>
+                <div class="calorie-info">
+                    <strong>📊 Estructura:</strong><br>
+                    • <strong>Calentamiento (5 min):</strong> Movilidad y activación<br>
+                    • <strong>HIIT Principal (30 min):</strong> 6 rondas de 5 minutos cada una<br>
+                    &nbsp;&nbsp;&nbsp;- 30 segundos: Alta intensidad (90-95% esfuerzo máximo)<br>
+                    &nbsp;&nbsp;&nbsp;- 90 segundos: Recuperación activa (caminata o trote suave)<br>
+                    &nbsp;&nbsp;&nbsp;- Repetir 10 veces por ronda<br>
+                    • <strong>Enfriamiento (5 min):</strong> Caminata suave + estiramientos<br><br>
+                    <strong>💡 Ejercicios para Alta Intensidad:</strong> Sprint, burpees, mountain climbers, jumping jacks, saltos de caja<br><br>
+                    <strong>🔥 Calorías Estimadas:</strong> 500-600 calorías (EPOC incluido)
+                </div>
+            </div>
+        </div>
+
+        <!-- DÍA 3: CICLISMO -->
+        <div class="day-section">
+            <h2>Día 3: Cardio Estado Estable - Ciclismo</h2>
+            <p><span class="cardio-type">Aeróbico</span><span class="cardio-type">Bajo Impacto</span><span class="cardio-type">Resistencia</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">Rutina Completa</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Calentamiento: 5 min</div>
+                    <div class="detail-box">Cardio Principal: 40 min</div>
+                    <div class="detail-box">Enfriamiento: 5 min</div>
+                </div>
+                <div class="calorie-info">
+                    <strong>📊 Estructura:</strong><br>
+                    • <strong>Calentamiento (5 min):</strong> Pedaleo suave con resistencia baja<br>
+                    • <strong>Cardio Principal (40 min):</strong> Ciclismo a ritmo constante (70-75% FCM)<br>
+                    &nbsp;&nbsp;&nbsp;- Alterna entre resistencia moderada y alta cada 10 minutos<br>
+                    • <strong>Enfriamiento (5 min):</strong> Pedaleo suave + estiramientos<br><br>
+                    <strong>💡 Intensidad:</strong> Mantén un ritmo constante. Si usas bicicleta estática, ajusta la resistencia para mantener 70-75% FCM.<br><br>
+                    <strong>🔥 Calorías Estimadas:</strong> 400-550 calorías (depende de la resistencia y cadencia)
+                </div>
+            </div>
+        </div>
+
+        <!-- DÍA 4: ENTRENAMIENTO CIRCUITO -->
+        <div class="day-section">
+            <h2>Día 4: Entrenamiento en Circuito Cardio</h2>
+            <p><span class="cardio-type">Circuito</span><span class="cardio-type">Fuerza-Cardio</span><span class="cardio-type">Quema de Grasa</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">Rutina Completa</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Calentamiento: 5 min</div>
+                    <div class="detail-box">Circuito: 35 min</div>
+                    <div class="detail-box">Enfriamiento: 5 min</div>
+                </div>
+                <div class="calorie-info">
+                    <strong>📊 Estructura:</strong><br>
+                    • <strong>Calentamiento (5 min):</strong> Movilidad completa<br>
+                    • <strong>Circuito Principal (35 min):</strong> 5 rondas completas<br>
+                    &nbsp;&nbsp;&nbsp;1. Burpees: 45 segundos<br>
+                    &nbsp;&nbsp;&nbsp;2. Mountain Climbers: 45 segundos<br>
+                    &nbsp;&nbsp;&nbsp;3. Jumping Jacks: 45 segundos<br>
+                    &nbsp;&nbsp;&nbsp;4. High Knees: 45 segundos<br>
+                    &nbsp;&nbsp;&nbsp;5. Saltos de Caja: 45 segundos<br>
+                    &nbsp;&nbsp;&nbsp;6. Descanso: 60 segundos<br>
+                    &nbsp;&nbsp;&nbsp;Repetir 5 rondas completas<br>
+                    • <strong>Enfriamiento (5 min):</strong> Caminata + estiramientos<br><br>
+                    <strong>💡 Intensidad:</strong> Máximo esfuerzo durante cada ejercicio, descanso activo entre rondas<br><br>
+                    <strong>🔥 Calorías Estimadas:</strong> 500-600 calorías
+                </div>
+            </div>
+        </div>
+
+        <!-- DÍA 5: ELÍPTICA -->
+        <div class="day-section">
+            <h2>Día 5: Cardio Estado Estable - Elíptica</h2>
+            <p><span class="cardio-type">Aeróbico</span><span class="cardio-type">Bajo Impacto</span><span class="cardio-type">Resistencia</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">Rutina Completa</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Calentamiento: 5 min</div>
+                    <div class="detail-box">Cardio Principal: 40 min</div>
+                    <div class="detail-box">Enfriamiento: 5 min</div>
+                </div>
+                <div class="calorie-info">
+                    <strong>📊 Estructura:</strong><br>
+                    • <strong>Calentamiento (5 min):</strong> Elíptica con resistencia baja<br>
+                    • <strong>Cardio Principal (40 min):</strong> Elíptica a ritmo constante (70-75% FCM)<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 0-10: Resistencia moderada<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 10-20: Resistencia alta<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 20-30: Resistencia moderada<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 30-40: Resistencia alta<br>
+                    • <strong>Enfriamiento (5 min):</strong> Elíptica suave + estiramientos<br><br>
+                    <strong>💡 Intensidad:</strong> Mantén un ritmo constante, alternando la resistencia para variar la intensidad<br><br>
+                    <strong>🔥 Calorías Estimadas:</strong> 450-550 calorías
+                </div>
+            </div>
+        </div>
+
+        <!-- DÍA 6: REMO -->
+        <div class="day-section">
+            <h2>Día 6: Cardio Estado Estable - Remo</h2>
+            <p><span class="cardio-type">Aeróbico</span><span class="cardio-type">Fuerza-Cardio</span><span class="cardio-type">Resistencia</span></p>
+            
+            <div class="exercise">
+                <div class="exercise-name">Rutina Completa</div>
+                <div class="exercise-details">
+                    <div class="detail-box">Calentamiento: 5 min</div>
+                    <div class="detail-box">Cardio Principal: 40 min</div>
+                    <div class="detail-box">Enfriamiento: 5 min</div>
+                </div>
+                <div class="calorie-info">
+                    <strong>📊 Estructura:</strong><br>
+                    • <strong>Calentamiento (5 min):</strong> Remo suave con resistencia baja<br>
+                    • <strong>Cardio Principal (40 min):</strong> Remo a ritmo constante (70-75% FCM)<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 0-10: Ritmo constante (20-24 remadas/min)<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 10-20: Ritmo rápido (26-30 remadas/min)<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 20-30: Ritmo constante (20-24 remadas/min)<br>
+                    &nbsp;&nbsp;&nbsp;- Minutos 30-40: Ritmo rápido (26-30 remadas/min)<br>
+                    • <strong>Enfriamiento (5 min):</strong> Remo suave + estiramientos<br><br>
+                    <strong>💡 Técnica:</strong> Mantén la técnica correcta: empuje con piernas, inclinación de cadera, tirón con brazos<br><br>
+                    <strong>🔥 Calorías Estimadas:</strong> 500-600 calorías (el remo quema muchas calorías)
+                </div>
+            </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 50px;">
+            <h3>💡 Consejos para Maximizar la Quema de Calorías</h3>
+            <ul>
+                <li><strong>Consistencia:</strong> Realiza esta rutina 6 días a la semana para mejores resultados</li>
+                <li><strong>Intensidad:</strong> Mantén la intensidad adecuada (70-75% FCM para estado estable, 90-95% para HIIT)</li>
+                <li><strong>Hidratación:</strong> Bebe agua antes, durante y después del entrenamiento</li>
+                <li><strong>Nutrición:</strong> Combina con una dieta balanceada para maximizar la pérdida de grasa</li>
+                <li><strong>Variedad:</strong> La variedad de métodos evita el aburrimiento y trabaja diferentes sistemas energéticos</li>
+                <li><strong>Monitoreo:</strong> Usa un monitor de frecuencia cardíaca para asegurar que estás en la zona correcta</li>
+                <li><strong>Progresión:</strong> Aumenta la intensidad o duración gradualmente cada semana</li>
+                <li><strong>Recuperación:</strong> Escucha a tu cuerpo y ajusta la intensidad si te sientes fatigado</li>
+                <li><strong>EPOC:</strong> Los entrenamientos HIIT y de circuito tienen efecto EPOC, quemando calorías después del entrenamiento</li>
+            </ul>
+        </div>
+
+        <div class="info-box" style="margin-top: 30px;">
+            <h3>📊 Notas sobre las Calorías Estimadas</h3>
+            <ul>
+                <li>Las calorías quemadas varían según: peso corporal, edad, género, condición física, intensidad real del ejercicio</li>
+                <li>Los valores estimados (450-600 calorías) son para una persona de 70-80 kg</li>
+                <li>Personas más pesadas quemarán más calorías, personas más ligeras quemarán menos</li>
+                <li>Usa un monitor de actividad física o pulsera de fitness para un cálculo más preciso</li>
+                <li>El efecto EPOC (quema de calorías post-ejercicio) puede agregar 50-100 calorías adicionales, especialmente en HIIT</li>
+            </ul>
+        </div>
+
+        <a href="index.html" class="back-link">← Volver al Índice</a>
+    </div>
+</body>
+</html>
+
