@@ -150,16 +150,88 @@
                 padding: 10px;
             }
             .container {
-                padding: 25px;
+                padding: 25px 15px;
             }
             h1 {
-                font-size: 2em;
+                font-size: 1.8em;
+                padding-bottom: 10px;
+                margin-bottom: 25px;
             }
             h2 {
-                font-size: 1.6em;
+                font-size: 1.5em;
+                margin-top: 35px;
+                margin-bottom: 20px;
+                padding-left: 15px;
+                border-left-width: 4px;
             }
             h3 {
                 font-size: 1.3em;
+                margin-top: 25px;
+                margin-bottom: 15px;
+            }
+            h4 {
+                font-size: 1.1em;
+            }
+            p {
+                font-size: 0.95em;
+                text-align: left;
+            }
+            ul, ol {
+                margin-left: 20px;
+                margin-bottom: 20px;
+            }
+            li {
+                margin-bottom: 8px;
+                font-size: 0.95em;
+            }
+            .macro-box {
+                padding: 15px;
+                margin: 12px 0;
+                font-size: 0.9em;
+            }
+            hr {
+                margin: 30px 0;
+            }
+            a {
+                word-break: break-word;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            body {
+                padding: 8px;
+            }
+            .container {
+                padding: 20px 12px;
+            }
+            h1 {
+                font-size: 1.5em;
+                margin-bottom: 20px;
+            }
+            h2 {
+                font-size: 1.3em;
+                margin-top: 30px;
+                margin-bottom: 15px;
+                padding-left: 12px;
+                border-left-width: 3px;
+            }
+            h3 {
+                font-size: 1.2em;
+                margin-top: 20px;
+            }
+            h4 {
+                font-size: 1em;
+            }
+            p, li {
+                font-size: 0.9em;
+            }
+            ul, ol {
+                margin-left: 18px;
+            }
+            .macro-box {
+                padding: 12px;
+                margin: 10px 0;
+                font-size: 0.85em;
             }
         }
     </style>
@@ -173,23 +245,23 @@
         <h3>Día 1 - Lunes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con ensalada mediterránea y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-mediterranea-aguacate">Pollo a la plancha con ensalada mediterránea y aguacate</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate completo, 50g queso feta, ensalada (400g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso feta, ensalada (280g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 15g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 10g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 10g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 6g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con verduras al vapor y queso parmesano</li>
-            <li><strong>Andrés:</strong> 200g atún, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 130g atún, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#salmon-verduras-vapor-queso-parmesano">Salmón con verduras al vapor y queso parmesano</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 35g | C: 12g</li>
             <li><strong>Macros Geraldyn:</strong> 350 kcal | P: 32g | G: 22g | C: 8g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con panceta y ensalada verde</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-revueltos-panceta-ensalada-verde-cena">Huevos revueltos con panceta y ensalada verde</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, ensalada (260g), 50g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, ensalada (180g), 30g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -202,15 +274,15 @@
         <h3>Día 2 - Martes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con ensalada de coles y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#lomo-cerdo-ensalada-rucula-aguacate">Lomo de cerdo con ensalada de rúcula y aguacate</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1 aguacate, 50g queso de cabra, ensalada (330g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/2 aguacate, 30g queso de cabra, ensalada (230g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de pollo y verduras con queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-pollo-verduras-queso">Sopa de pollo y verduras con queso</a></li>
             <li><strong>Andrés:</strong> 500ml caldo, 150g pollo, 330g verduras, 40g queso parmesano, 15g mantequilla</li>
             <li><strong>Geraldyn:</strong> 350ml caldo, 100g pollo, 230g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
@@ -218,7 +290,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada completa y queso mozzarella</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#atun-ensalada-completa-queso-mozzarella-cena">Atún con ensalada completa y queso mozzarella</a></li>
             <li><strong>Andrés:</strong> 200g atún enlatado, 1/2 aguacate, 50g queso mozzarella, ensalada (290g)</li>
             <li><strong>Geraldyn:</strong> 130g atún enlatado, 1/4 aguacate, 30g queso mozzarella, ensalada (200g)</li>
             <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 10g</li>
@@ -231,7 +303,7 @@
         <h3>Día 3 - Miércoles</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con tocino y verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-verduras-salteadas">Huevos revueltos con tocino y verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, 270g verduras, 60g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, 180g verduras, 35g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -239,7 +311,7 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#muslo-pollo-verduras-vapor-cena">Muslo de pollo con verduras al vapor</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 150g brócoli, 150g coliflor, 100g espárragos, 40g queso feta, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 100g brócoli, 100g coliflor, 65g espárragos, 25g queso feta, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 600 kcal | P: 55g | G: 40g | C: 12g</li>
@@ -247,7 +319,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#solomillo-cerdo-ensalada-kale">Solomillo de cerdo con ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1/2 aguacate, 30g queso parmesano, ensalada (340g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/4 aguacate, 20g queso parmesano, ensalada (235g)</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 45g | G: 30g | C: 8g</li>
@@ -260,23 +332,23 @@
         <h3>Día 4 - Jueves</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pechuga de pollo con aguacate y ensalada mixta</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-mixta-aguacate">Pechuga de pollo con aguacate y ensalada mixta</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate, 50g queso mozzarella, ensalada (360g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso mozzarella, ensalada (250g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de atún y verduras</li>
-            <li><strong>Andrés:</strong> 500ml caldo, 150g atún, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 350ml caldo, 100g atún, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#sopa-salmon-verduras">Sopa de salmón y verduras</a></li>
+            <li><strong>Andrés:</strong> 500ml caldo, 150g salmón, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 350ml caldo, 100g salmón, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
             <li><strong>Macros Geraldyn:</strong> 300 kcal | P: 27g | G: 20g | C: 7g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos con panceta y verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-panceta-verduras-vapor">Huevos con panceta y verduras al vapor</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, 230g verduras, 50g queso de cabra</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, 160g verduras, 30g queso de cabra</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -289,7 +361,7 @@
         <h3>Día 5 - Viernes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con verduras salteadas y queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#lomo-cerdo-verduras-salteadas-almuerzo">Lomo de cerdo con verduras salteadas y queso</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1/2 aguacate, 50g queso parmesano, 420g verduras, 25g mantequilla</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/4 aguacate, 30g queso parmesano, 290g verduras, 15g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
@@ -297,15 +369,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada completa y aguacate</li>
-            <li><strong>Andrés:</strong> 200g atún fresco, 1/2 aguacate, 50g queso feta, ensalada (440g)</li>
-            <li><strong>Geraldyn:</strong> 130g atún fresco, 1/4 aguacate, 30g queso feta, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#salmon-ensalada-completa-aguacate">Salmón con ensalada completa y aguacate</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 1/2 aguacate, 50g queso feta, ensalada (440g)</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 1/4 aguacate, 30g queso feta, ensalada (305g)</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con queso y verduras</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-revueltos-tocino-ensalada-verde-cena">Huevos revueltos con tocino y ensalada verde</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 20g mantequilla, 250g verduras, 60g queso cheddar, 1/4 aguacate</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 12g mantequilla, 165g verduras, 35g queso cheddar, 1/4 aguacate</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 40g | G: 40g | C: 8g</li>
@@ -318,15 +390,15 @@
         <h3>Día 6 - Sábado</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pechuga de pollo con ensalada de coles y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-rucula-aguacate-queso-cabra">Pechuga de pollo con ensalada de rúcula y aguacate</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate, 50g queso de cabra, ensalada (350g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso de cabra, ensalada (245g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de pollo y verduras con queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-pollo-verduras-queso">Sopa de pollo y verduras con queso</a></li>
             <li><strong>Andrés:</strong> 500ml caldo, 150g pollo, 330g verduras, 40g queso parmesano, 15g mantequilla</li>
             <li><strong>Geraldyn:</strong> 350ml caldo, 100g pollo, 230g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
@@ -334,7 +406,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#solomillo-cerdo-verduras-vapor">Solomillo de cerdo con verduras al vapor</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 150g brócoli, 150g coliflor, 100g espárragos, 30g queso parmesano, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 100g brócoli, 100g coliflor, 65g espárragos, 20g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 40g | C: 12g</li>
@@ -347,7 +419,7 @@
         <h3>Día 7 - Domingo</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos con tocino y verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-verduras-salteadas">Huevos con tocino y verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, 270g verduras, 60g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, 180g verduras, 35g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -355,15 +427,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada mediterránea</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#atun-ensalada-mediterranea">Atún con ensalada mediterránea</a></li>
             <li><strong>Andrés:</strong> 200g atún enlatado, 1/2 aguacate, 50g queso mozzarella, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún enlatado, 1/4 aguacate, 30g queso mozzarella, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#muslo-pollo-ensalada-kale">Muslo de pollo con ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 1/2 aguacate, 40g queso feta, ensalada (330g)</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 1/4 aguacate, 25g queso feta, ensalada (230g)</li>
             <li><strong>Macros Andrés:</strong> 400 kcal | P: 50g | G: 35g | C: 10g</li>
@@ -377,7 +449,7 @@
         <h3>Día 8 - Lunes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con ensalada de espinaca y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-espinaca-aguacate">Pollo a la plancha con ensalada de espinaca y aguacate</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate, 50g queso feta, ensalada (380g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso feta, ensalada (265g)</li>
             <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 14g</li>
@@ -385,15 +457,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con brócoli y coliflor al vapor</li>
-            <li><strong>Andrés:</strong> 200g atún, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 130g atún, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#salmon-verduras-vapor-queso-parmesano">Salmón con brócoli y coliflor al vapor</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 35g | C: 12g</li>
             <li><strong>Macros Geraldyn:</strong> 350 kcal | P: 32g | G: 22g | C: 8g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con panceta y ensalada verde</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-revueltos-panceta-ensalada-verde-cena">Huevos revueltos con panceta y ensalada verde</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, ensalada (260g), 50g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, ensalada (180g), 30g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -406,27 +478,27 @@
         <h3>Día 9 - Martes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con ensalada mixta y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#solomillo-cerdo-ensalada-mixta-aguacate">Solomillo de cerdo con ensalada mixta y aguacate</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1 aguacate, 50g queso de cabra, ensalada (360g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/2 aguacate, 30g queso de cabra, ensalada (250g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de atún y verduras con queso</li>
-            <li><strong>Andrés:</strong> 500ml caldo, 150g atún, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 350ml caldo, 100g atún, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-salmon-verduras-queso">Sopa de salmón y verduras con queso</a></li>
+            <li><strong>Andrés:</strong> 500ml caldo, 150g salmón, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 350ml caldo, 100g salmón, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
             <li><strong>Macros Geraldyn:</strong> 300 kcal | P: 27g | G: 20g | C: 7g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#muslo-pollo-verduras-salteadas">Muslo de pollo con verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 1/2 aguacate, 40g queso feta, 400g verduras, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 1/4 aguacate, 25g queso feta, 280g verduras, 12g mantequilla</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <div class="macro-box"><p><strong>Total día Andrés:</strong> 1,750 kcal | P: 150g | G: 125g | C: 34g</p></div>
         <div class="macro-box"><p><strong>Total día Geraldyn:</strong> 1,080 kcal | P: 98g | G: 78g | C: 23g</p></div>
@@ -435,7 +507,7 @@
         <h3>Día 10 - Miércoles</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con tocino y champiñones</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-champinones">Huevos revueltos con tocino y champiñones</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, 150g champiñones, 60g queso cheddar, 100g espinaca</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, 100g champiñones, 35g queso cheddar, 70g espinaca</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -443,15 +515,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pechuga de pollo con ensalada de coles de Bruselas</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#pechuga-pollo-ensalada-rucula">Pechuga de pollo con ensalada de rúcula</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1/2 aguacate, 50g queso mozzarella, ensalada (350g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/4 aguacate, 30g queso mozzarella, ensalada (245g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 55g | G: 40g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 35g | G: 25g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 55g | G: 40g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 35g | G: 25g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#lomo-cerdo-verduras-vapor-queso">Lomo de cerdo con verduras al vapor y queso</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 150g brócoli, 150g coliflor, 100g espárragos, 30g queso parmesano, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 100g brócoli, 100g coliflor, 65g espárragos, 20g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 45g | G: 30g | C: 8g</li>
@@ -464,15 +536,15 @@
         <h3>Día 11 - Jueves</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada completa y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#salmon-ensalada-completa-aguacate">Atún con ensalada completa y aguacate</a></li>
             <li><strong>Andrés:</strong> 200g atún fresco, 1 aguacate, 50g queso feta, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún fresco, 1/2 aguacate, 30g queso feta, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de pollo y verduras</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-pollo-verduras-queso">Sopa de pollo y verduras</a></li>
             <li><strong>Andrés:</strong> 500ml caldo, 150g pollo, 330g verduras, 40g queso parmesano, 15g mantequilla</li>
             <li><strong>Geraldyn:</strong> 350ml caldo, 100g pollo, 230g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
@@ -480,7 +552,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos con panceta y ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-panceta-ensalada-kale">Huevos con panceta y ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, ensalada (330g), 50g queso de cabra</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, ensalada (230g), 30g queso de cabra</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -493,7 +565,7 @@
         <h3>Día 12 - Viernes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con verduras salteadas y queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-verduras-salteadas-queso">Pollo a la plancha con verduras salteadas y queso</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1/2 aguacate, 50g queso parmesano, 420g verduras, 25g mantequilla</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/4 aguacate, 30g queso parmesano, 290g verduras, 15g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
@@ -501,15 +573,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada mediterránea</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#atun-ensalada-mediterranea">Atún con ensalada mediterránea</a></li>
             <li><strong>Andrés:</strong> 200g atún enlatado, 1/2 aguacate, 50g queso mozzarella, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún enlatado, 1/4 aguacate, 30g queso mozzarella, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con verduras al vapor y queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#solomillo-cerdo-verduras-vapor-queso">Solomillo de cerdo con verduras al vapor y queso</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 150g brócoli, 150g coliflor, 30g queso parmesano, 20g mantequilla, 1/4 aguacate</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 100g brócoli, 100g coliflor, 20g queso parmesano, 12g mantequilla, 1/4 aguacate</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 40g | G: 40g | C: 8g</li>
@@ -522,7 +594,7 @@
         <h3>Día 13 - Sábado</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con tocino y ensalada verde</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-ensalada-verde">Huevos revueltos con tocino y ensalada verde</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, ensalada (260g), 60g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, ensalada (180g), 35g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -530,17 +602,17 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con ensalada de coles</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#muslo-pollo-ensalada-rucula">Muslo de pollo con ensalada de rúcula</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 1 aguacate, 40g queso feta, ensalada (350g)</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 1/2 aguacate, 25g queso feta, ensalada (245g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de atún y verduras</li>
-            <li><strong>Andrés:</strong> 500ml caldo, 150g atún, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 350ml caldo, 100g atún, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#sopa-salmon-verduras">Sopa de salmón y verduras</a></li>
+            <li><strong>Andrés:</strong> 500ml caldo, 150g salmón, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 350ml caldo, 100g salmón, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
             <li><strong>Macros Geraldyn:</strong> 300 kcal | P: 27g | G: 20g | C: 7g</li>
         </ul>
@@ -554,20 +626,20 @@
             <li><strong>Plato:</strong> Lomo de cerdo con ensalada mixta y aguacate</li>
             <li><strong>Andrés:</strong> 200g cerdo, 1 aguacate, 50g queso de cabra, ensalada (360g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/2 aguacate, 30g queso de cabra, ensalada (250g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con verduras al vapor</li>
-            <li><strong>Andrés:</strong> 200g atún, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 130g atún, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#salmon-verduras-vapor-queso-parmesano">Salmón con verduras al vapor</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 35g | C: 12g</li>
             <li><strong>Macros Geraldyn:</strong> 350 kcal | P: 32g | G: 22g | C: 8g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pechuga de pollo con ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#pechuga-pollo-ensalada-kale">Pechuga de pollo con ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1/2 aguacate, 50g queso mozzarella, ensalada (330g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/4 aguacate, 30g queso mozzarella, ensalada (230g)</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 40g | C: 10g</li>
@@ -581,27 +653,27 @@
         <h3>Día 15 - Lunes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con ensalada de rúcula y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-rucula-aguacate-queso-cabra">Pollo a la plancha con ensalada de rúcula y aguacate</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate, 50g queso feta, ensalada (400g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso feta, ensalada (280g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 15g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 10g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 10g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 6g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con espárragos y champiñones salteados</li>
-            <li><strong>Andrés:</strong> 200g atún, 150g espárragos, 150g champiñones, 40g queso parmesano, 25g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 130g atún, 100g espárragos, 100g champiñones, 25g queso parmesano, 15g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#salmon-esparragos-champinones-salteados">Salmón con espárragos y champiñones salteados</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 150g espárragos, 150g champiñones, 40g queso parmesano, 25g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 100g espárragos, 100g champiñones, 25g queso parmesano, 15g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 35g | C: 10g</li>
             <li><strong>Macros Geraldyn:</strong> 350 kcal | P: 32g | G: 22g | C: 7g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con panceta y ensalada de coles</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-revueltos-panceta-ensalada-rucula">Huevos revueltos con panceta y ensalada de rúcula</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, ensalada (350g), 50g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, ensalada (245g), 30g queso cheddar</li>
-            <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 10g</li>
-            <li><strong>Macros Geraldyn:</strong> 320 kcal | P: 30g | G: 26g | C: 7g</li>
+            <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 5g</li>
+            <li><strong>Macros Geraldyn:</strong> 320 kcal | P: 30g | G: 26g | C: 3g</li>
         </ul>
         <div class="macro-box"><p><strong>Total día Andrés:</strong> 1,800 kcal | P: 160g | G: 130g | C: 35g</p></div>
         <div class="macro-box"><p><strong>Total día Geraldyn:</strong> 1,090 kcal | P: 104g | G: 80g | C: 24g</p></div>
@@ -610,15 +682,15 @@
         <h3>Día 16 - Martes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con ensalada mediterránea</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#solomillo-cerdo-ensalada-mediterranea">Solomillo de cerdo con ensalada mediterránea</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1 aguacate, 50g queso de cabra, ensalada (360g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/2 aguacate, 30g queso de cabra, ensalada (250g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de pollo y verduras con queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-pollo-verduras-queso">Sopa de pollo y verduras con queso</a></li>
             <li><strong>Andrés:</strong> 500ml caldo, 150g pollo, 330g verduras, 40g queso parmesano, 15g mantequilla</li>
             <li><strong>Geraldyn:</strong> 350ml caldo, 100g pollo, 230g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
@@ -626,11 +698,11 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada completa y queso mozzarella</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#atun-ensalada-completa-queso-mozzarella-cena">Atún con ensalada completa y queso mozzarella</a></li>
             <li><strong>Andrés:</strong> 200g atún enlatado, 1/2 aguacate, 50g queso mozzarella, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún enlatado, 1/4 aguacate, 30g queso mozzarella, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <div class="macro-box"><p><strong>Total día Andrés:</strong> 1,750 kcal | P: 150g | G: 125g | C: 34g</p></div>
         <div class="macro-box"><p><strong>Total día Geraldyn:</strong> 1,080 kcal | P: 98g | G: 78g | C: 23g</p></div>
@@ -639,7 +711,7 @@
         <h3>Día 17 - Miércoles</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con tocino y verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-verduras-salteadas">Huevos revueltos con tocino y verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, 270g verduras, 60g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, 180g verduras, 35g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -647,7 +719,7 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con brócoli y coliflor al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#muslo-pollo-brocoli-coliflor-vapor">Muslo de pollo con brócoli y coliflor al vapor</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 150g brócoli, 150g coliflor, 40g queso feta, 20g mantequilla, 1/2 aguacate</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 100g brócoli, 100g coliflor, 25g queso feta, 12g mantequilla, 1/4 aguacate</li>
             <li><strong>Macros Andrés:</strong> 600 kcal | P: 55g | G: 45g | C: 12g</li>
@@ -655,7 +727,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#lomo-cerdo-ensalada-kale">Lomo de cerdo con ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1/2 aguacate, 30g queso parmesano, ensalada (330g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/4 aguacate, 20g queso parmesano, ensalada (230g)</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 45g | G: 30g | C: 8g</li>
@@ -668,23 +740,23 @@
         <h3>Día 18 - Jueves</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pechuga de pollo con ensalada mixta y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-mixta-aguacate">Pechuga de pollo con ensalada mixta y aguacate</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate, 50g queso mozzarella, ensalada (360g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso mozzarella, ensalada (250g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de atún y verduras</li>
-            <li><strong>Andrés:</strong> 500ml caldo, 150g atún, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 350ml caldo, 100g atún, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#sopa-salmon-verduras">Sopa de salmón y verduras</a></li>
+            <li><strong>Andrés:</strong> 500ml caldo, 150g salmón, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 350ml caldo, 100g salmón, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
             <li><strong>Macros Geraldyn:</strong> 300 kcal | P: 27g | G: 20g | C: 7g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos con panceta y verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-panceta-verduras-vapor">Huevos con panceta y verduras al vapor</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, 230g verduras, 50g queso de cabra</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, 160g verduras, 30g queso de cabra</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -697,15 +769,15 @@
         <h3>Día 19 - Viernes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada de espinaca y aguacate</li>
-            <li><strong>Andrés:</strong> 200g atún fresco, 1 aguacate, 50g queso feta, ensalada (400g)</li>
-            <li><strong>Geraldyn:</strong> 130g atún fresco, 1/2 aguacate, 30g queso feta, ensalada (280g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 8g</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#salmon-ensalada-espinaca-aguacate">Salmón con ensalada de espinaca y aguacate</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 1 aguacate, 50g queso feta, ensalada (400g)</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 1/2 aguacate, 30g queso feta, ensalada (280g)</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#lomo-cerdo-verduras-salteadas-almuerzo">Lomo de cerdo con verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1/2 aguacate, 50g queso parmesano, 420g verduras, 25g mantequilla</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/4 aguacate, 30g queso parmesano, 290g verduras, 15g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
@@ -713,11 +785,11 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con ensalada de coles de Bruselas</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-rucula-aguacate-queso-cabra">Pollo a la plancha con ensalada de rúcula</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1/2 aguacate, 50g queso mozzarella, ensalada (350g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/4 aguacate, 30g queso mozzarella, ensalada (245g)</li>
-            <li><strong>Macros Andrés:</strong> 350 kcal | P: 50g | G: 30g | C: 8g</li>
-            <li><strong>Macros Geraldyn:</strong> 220 kcal | P: 32g | G: 19g | C: 5g</li>
+            <li><strong>Macros Andrés:</strong> 350 kcal | P: 50g | G: 30g | C: 3g</li>
+            <li><strong>Macros Geraldyn:</strong> 220 kcal | P: 32g | G: 19g | C: 2g</li>
         </ul>
         <div class="macro-box"><p><strong>Total día Andrés:</strong> 1,800 kcal | P: 175g | G: 135g | C: 32g</p></div>
         <div class="macro-box"><p><strong>Total día Geraldyn:</strong> 1,060 kcal | P: 113g | G: 81g | C: 21g</p></div>
@@ -726,7 +798,7 @@
         <h3>Día 20 - Sábado</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con tocino y champiñones</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-champinones">Huevos revueltos con tocino y champiñones</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, 150g champiñones, 60g queso cheddar, 100g espinaca</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, 100g champiñones, 35g queso cheddar, 70g espinaca</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -734,7 +806,7 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de pollo y verduras</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-pollo-verduras-queso">Sopa de pollo y verduras</a></li>
             <li><strong>Andrés:</strong> 500ml caldo, 150g pollo, 330g verduras, 40g queso parmesano, 15g mantequilla</li>
             <li><strong>Geraldyn:</strong> 350ml caldo, 100g pollo, 230g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
@@ -742,7 +814,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#solomillo-cerdo-verduras-vapor">Solomillo de cerdo con verduras al vapor</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 150g brócoli, 150g coliflor, 100g espárragos, 30g queso parmesano, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 100g brócoli, 100g coliflor, 65g espárragos, 20g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 40g | C: 12g</li>
@@ -755,23 +827,23 @@
         <h3>Día 21 - Domingo</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con ensalada mediterránea</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#muslo-pollo-ensalada-mediterranea">Muslo de pollo con ensalada mediterránea</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 1 aguacate, 50g queso de cabra, ensalada (360g)</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 1/2 aguacate, 30g queso de cabra, ensalada (250g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada completa y queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#atun-ensalada-completa-queso-mozzarella-cena">Atún con ensalada completa y queso mozzarella</a></li>
             <li><strong>Andrés:</strong> 200g atún enlatado, 1/2 aguacate, 50g queso mozzarella, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún enlatado, 1/4 aguacate, 30g queso mozzarella, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos con panceta y ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-panceta-ensalada-kale">Huevos con panceta y ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, ensalada (330g), 50g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, ensalada (230g), 30g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -785,23 +857,23 @@
         <h3>Día 22 - Lunes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con ensalada de rúcula y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-rucula-aguacate-queso-cabra">Pollo a la plancha con ensalada de rúcula y aguacate</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate, 50g queso feta, ensalada (400g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso feta, ensalada (280g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 15g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 10g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 10g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 6g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con verduras al vapor y queso parmesano</li>
-            <li><strong>Andrés:</strong> 200g atún, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 130g atún, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#salmon-verduras-vapor-queso-parmesano">Salmón con verduras al vapor y queso parmesano</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 35g | C: 12g</li>
             <li><strong>Macros Geraldyn:</strong> 350 kcal | P: 32g | G: 22g | C: 8g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con panceta y ensalada verde</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-revueltos-panceta-ensalada-verde-cena">Huevos revueltos con panceta y ensalada verde</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, ensalada (260g), 50g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, ensalada (180g), 30g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -814,27 +886,27 @@
         <h3>Día 23 - Martes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con ensalada de coles y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#lomo-cerdo-ensalada-rucula-aguacate">Lomo de cerdo con ensalada de rúcula y aguacate</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1 aguacate, 50g queso de cabra, ensalada (330g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/2 aguacate, 30g queso de cabra, ensalada (230g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de atún y verduras con queso</li>
-            <li><strong>Andrés:</strong> 500ml caldo, 150g atún, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 350ml caldo, 100g atún, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-salmon-verduras-queso">Sopa de salmón y verduras con queso</a></li>
+            <li><strong>Andrés:</strong> 500ml caldo, 150g salmón, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 350ml caldo, 100g salmón, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
             <li><strong>Macros Geraldyn:</strong> 300 kcal | P: 27g | G: 20g | C: 7g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#muslo-pollo-verduras-salteadas">Muslo de pollo con verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 1/2 aguacate, 40g queso feta, 400g verduras, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 1/4 aguacate, 25g queso feta, 280g verduras, 12g mantequilla</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <div class="macro-box"><p><strong>Total día Andrés:</strong> 1,750 kcal | P: 150g | G: 125g | C: 34g</p></div>
         <div class="macro-box"><p><strong>Total día Geraldyn:</strong> 1,080 kcal | P: 98g | G: 78g | C: 23g</p></div>
@@ -843,7 +915,7 @@
         <h3>Día 24 - Miércoles</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con tocino y verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-verduras-salteadas">Huevos revueltos con tocino y verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, 270g verduras, 60g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, 180g verduras, 35g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -851,15 +923,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pechuga de pollo con ensalada de coles de Bruselas</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#pechuga-pollo-ensalada-rucula">Pechuga de pollo con ensalada de rúcula</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1/2 aguacate, 50g queso mozzarella, ensalada (350g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/4 aguacate, 30g queso mozzarella, ensalada (245g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 55g | G: 40g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 35g | G: 25g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 55g | G: 40g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 35g | G: 25g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#solomillo-cerdo-verduras-vapor">Solomillo de cerdo con verduras al vapor</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 150g brócoli, 150g coliflor, 100g espárragos, 30g queso parmesano, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 100g brócoli, 100g coliflor, 65g espárragos, 20g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 45g | G: 30g | C: 8g</li>
@@ -872,15 +944,15 @@
         <h3>Día 25 - Jueves</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada completa y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#salmon-ensalada-completa-aguacate">Atún con ensalada completa y aguacate</a></li>
             <li><strong>Andrés:</strong> 200g atún fresco, 1 aguacate, 50g queso feta, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún fresco, 1/2 aguacate, 30g queso feta, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 750 kcal | P: 65g | G: 55g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 420 kcal | P: 42g | G: 32g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de pollo y verduras</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-pollo-verduras-queso">Sopa de pollo y verduras</a></li>
             <li><strong>Andrés:</strong> 500ml caldo, 150g pollo, 330g verduras, 40g queso parmesano, 15g mantequilla</li>
             <li><strong>Geraldyn:</strong> 350ml caldo, 100g pollo, 230g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
@@ -888,7 +960,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos con panceta y ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#huevos-panceta-ensalada-kale">Huevos con panceta y ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 4 huevos, 80g panceta, 15g mantequilla, ensalada (330g), 50g queso de cabra</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 10g mantequilla, ensalada (230g), 30g queso de cabra</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 45g | G: 40g | C: 8g</li>
@@ -901,7 +973,7 @@
         <h3>Día 26 - Viernes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con verduras salteadas y queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-verduras-salteadas-queso">Pollo a la plancha con verduras salteadas y queso</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1/2 aguacate, 50g queso parmesano, 420g verduras, 25g mantequilla</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/4 aguacate, 30g queso parmesano, 290g verduras, 15g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
@@ -909,15 +981,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada mediterránea</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#atun-ensalada-mediterranea">Atún con ensalada mediterránea</a></li>
             <li><strong>Andrés:</strong> 200g atún enlatado, 1/2 aguacate, 50g queso mozzarella, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún enlatado, 1/4 aguacate, 30g queso mozzarella, ensalada (305g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con verduras al vapor y queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#lomo-cerdo-verduras-vapor-queso">Lomo de cerdo con verduras al vapor y queso</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 150g brócoli, 150g coliflor, 30g queso parmesano, 20g mantequilla, 1/4 aguacate</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 100g brócoli, 100g coliflor, 20g queso parmesano, 12g mantequilla, 1/4 aguacate</li>
             <li><strong>Macros Andrés:</strong> 500 kcal | P: 40g | G: 40g | C: 8g</li>
@@ -930,7 +1002,7 @@
         <h3>Día 27 - Sábado</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con tocino y ensalada verde</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-tocino-ensalada-verde">Huevos revueltos con tocino y ensalada verde</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 100g tocino, 20g mantequilla, ensalada (260g), 60g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 65g tocino, 12g mantequilla, ensalada (180g), 35g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -938,17 +1010,17 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con ensalada de coles</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#muslo-pollo-ensalada-rucula">Muslo de pollo con ensalada de rúcula</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 1 aguacate, 40g queso feta, ensalada (350g)</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 1/2 aguacate, 25g queso feta, ensalada (245g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de atún y verduras</li>
-            <li><strong>Andrés:</strong> 500ml caldo, 150g atún, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 350ml caldo, 100g atún, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#sopa-salmon-verduras">Sopa de salmón y verduras</a></li>
+            <li><strong>Andrés:</strong> 500ml caldo, 150g salmón, 360g verduras, 40g queso parmesano, 15g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 350ml caldo, 100g salmón, 245g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
             <li><strong>Macros Geraldyn:</strong> 300 kcal | P: 27g | G: 20g | C: 7g</li>
         </ul>
@@ -959,23 +1031,23 @@
         <h3>Día 28 - Domingo</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Solomillo de cerdo con ensalada mixta y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#solomillo-cerdo-ensalada-mixta-aguacate">Solomillo de cerdo con ensalada mixta y aguacate</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1 aguacate, 50g queso de cabra, ensalada (360g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/2 aguacate, 30g queso de cabra, ensalada (250g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con verduras al vapor</li>
-            <li><strong>Andrés:</strong> 200g atún, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
-            <li><strong>Geraldyn:</strong> 130g atún, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#salmon-verduras-vapor-queso-parmesano">Salmón con verduras al vapor</a></li>
+            <li><strong>Andrés:</strong> 200g salmón, 150g brócoli, 150g coliflor, 100g champiñones, 40g queso parmesano, 20g mantequilla</li>
+            <li><strong>Geraldyn:</strong> 130g salmón, 100g brócoli, 100g coliflor, 65g champiñones, 25g queso parmesano, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 35g | C: 12g</li>
             <li><strong>Macros Geraldyn:</strong> 350 kcal | P: 32g | G: 22g | C: 8g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pechuga de pollo con ensalada de kale</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#pechuga-pollo-ensalada-kale">Pechuga de pollo con ensalada de kale</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1/2 aguacate, 50g queso mozzarella, ensalada (330g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/4 aguacate, 30g queso mozzarella, ensalada (230g)</li>
             <li><strong>Macros Andrés:</strong> 550 kcal | P: 50g | G: 40g | C: 10g</li>
@@ -988,7 +1060,7 @@
         <h3>Día 29 - Lunes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Huevos revueltos con panceta y verduras salteadas</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#huevos-revueltos-panceta-verduras-salteadas">Huevos revueltos con panceta y verduras salteadas</a></li>
             <li><strong>Andrés:</strong> 5 huevos, 80g panceta, 20g mantequilla, 270g verduras, 60g queso cheddar</li>
             <li><strong>Geraldyn:</strong> 3 huevos, 50g panceta, 12g mantequilla, 180g verduras, 35g queso cheddar</li>
             <li><strong>Macros Andrés:</strong> 800 kcal | P: 55g | G: 60g | C: 8g</li>
@@ -996,15 +1068,15 @@
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Pollo a la plancha con ensalada mediterránea</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#pollo-plancha-ensalada-mediterranea-aguacate">Pollo a la plancha con ensalada mediterránea</a></li>
             <li><strong>Andrés:</strong> 250g pollo, 1 aguacate, 50g queso feta, ensalada (400g)</li>
             <li><strong>Geraldyn:</strong> 160g pollo, 1/2 aguacate, 30g queso feta, ensalada (280g)</li>
-            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 600 kcal | P: 50g | G: 45g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 380 kcal | P: 32g | G: 28g | C: 4g</li>
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Atún con ensalada completa y queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#atun-ensalada-completa-queso-mozzarella-cena">Atún con ensalada completa y queso mozzarella</a></li>
             <li><strong>Andrés:</strong> 200g atún enlatado, 1/2 aguacate, 50g queso mozzarella, ensalada (440g)</li>
             <li><strong>Geraldyn:</strong> 130g atún enlatado, 1/4 aguacate, 30g queso mozzarella, ensalada (305g)</li>
             <li><strong>Macros Andrés:</strong> 400 kcal | P: 50g | G: 30g | C: 10g</li>
@@ -1017,15 +1089,15 @@
         <h3>Día 30 - Martes</h3>
         <p><strong>Desayuno (9:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Lomo de cerdo con ensalada de coles y aguacate</li>
+            <li><strong>Plato:</strong> <a href="recetas_desayunos.html#lomo-cerdo-ensalada-rucula-aguacate">Lomo de cerdo con ensalada de rúcula y aguacate</a></li>
             <li><strong>Andrés:</strong> 200g cerdo, 1 aguacate, 50g queso de cabra, ensalada (330g)</li>
             <li><strong>Geraldyn:</strong> 130g cerdo, 1/2 aguacate, 30g queso de cabra, ensalada (230g)</li>
-            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 12g</li>
-            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 8g</li>
+            <li><strong>Macros Andrés:</strong> 700 kcal | P: 60g | G: 50g | C: 7g</li>
+            <li><strong>Macros Geraldyn:</strong> 400 kcal | P: 39g | G: 30g | C: 4g</li>
         </ul>
         <p><strong>Almuerzo (12:30 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Sopa de pollo y verduras con queso</li>
+            <li><strong>Plato:</strong> <a href="recetas_almuerzos.html#sopa-pollo-verduras-queso">Sopa de pollo y verduras con queso</a></li>
             <li><strong>Andrés:</strong> 500ml caldo, 150g pollo, 330g verduras, 40g queso parmesano, 15g mantequilla</li>
             <li><strong>Geraldyn:</strong> 350ml caldo, 100g pollo, 230g verduras, 25g queso parmesano, 10g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 450 kcal | P: 40g | G: 30g | C: 10g</li>
@@ -1033,7 +1105,7 @@
         </ul>
         <p><strong>Cena (17:00 ambos)</strong></p>
         <ul>
-            <li><strong>Plato:</strong> Muslo de pollo con verduras al vapor</li>
+            <li><strong>Plato:</strong> <a href="recetas_cenas.html#muslo-pollo-verduras-vapor-cena">Muslo de pollo con verduras al vapor</a></li>
             <li><strong>Andrés:</strong> 250g muslo pollo, 150g brócoli, 150g coliflor, 100g espárragos, 40g queso feta, 20g mantequilla</li>
             <li><strong>Geraldyn:</strong> 160g muslo pollo, 100g brócoli, 100g coliflor, 65g espárragos, 25g queso feta, 12g mantequilla</li>
             <li><strong>Macros Andrés:</strong> 650 kcal | P: 55g | G: 45g | C: 12g</li>

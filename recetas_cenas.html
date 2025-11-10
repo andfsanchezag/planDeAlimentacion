@@ -150,16 +150,87 @@
                 padding: 10px;
             }
             .container {
-                padding: 25px;
+                padding: 25px 15px;
             }
             h1 {
-                font-size: 2em;
+                font-size: 1.8em;
+                padding-bottom: 10px;
+                margin-bottom: 25px;
             }
             h2 {
-                font-size: 1.6em;
+                font-size: 1.5em;
+                margin-top: 35px;
+                margin-bottom: 20px;
+                padding-left: 15px;
+                border-left-width: 4px;
             }
             h3 {
                 font-size: 1.3em;
+                margin-top: 25px;
+                margin-bottom: 15px;
+            }
+            h4 {
+                font-size: 1.1em;
+            }
+            p {
+                font-size: 0.95em;
+                text-align: left;
+            }
+            ul, ol {
+                margin-left: 20px;
+                margin-bottom: 20px;
+            }
+            li {
+                margin-bottom: 8px;
+                font-size: 0.95em;
+            }
+            .ingredients, .preparation, .time-box, .notes {
+                padding: 15px;
+                margin: 15px 0;
+            }
+            .recipe-section {
+                padding: 15px;
+                margin: 20px 0;
+            }
+            hr {
+                margin: 30px 0;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            body {
+                padding: 8px;
+            }
+            .container {
+                padding: 20px 12px;
+            }
+            h1 {
+                font-size: 1.5em;
+                margin-bottom: 20px;
+            }
+            h2 {
+                font-size: 1.3em;
+                margin-top: 30px;
+                margin-bottom: 15px;
+                padding-left: 12px;
+                border-left-width: 3px;
+            }
+            h3 {
+                font-size: 1.2em;
+                margin-top: 20px;
+            }
+            h4 {
+                font-size: 1em;
+            }
+            p, li {
+                font-size: 0.9em;
+            }
+            ul, ol {
+                margin-left: 18px;
+            }
+            .ingredients, .preparation, .time-box, .notes, .recipe-section {
+                padding: 12px;
+                margin: 12px 0;
             }
         }
     </style>
@@ -167,32 +238,18 @@
 <body>
     <div class="container">
         <h1>Recetas de Cenas</h1>
-        <h2>Huevos revueltos con panceta y ensalada verde</h2>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <h2 id="huevos-revueltos-panceta-ensalada-verde-cena">Huevos revueltos con panceta y ensalada verde</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>4 huevos</li>
-            <li>80g panceta (cortada en cubos)</li>
-            <li>15g mantequilla</li>
-            <li>100g lechuga</li>
-            <li>80g espinaca</li>
-            <li>50g rúcula</li>
-            <li>30g apio</li>
-            <li>50g queso cheddar (rallado)</li>
-            <li>10ml aceite de oliva</li>
-            <li>Limón</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>3 huevos</li>
-            <li>50g panceta</li>
-            <li>10g mantequilla</li>
-            <li>70g lechuga</li>
-            <li>55g espinaca</li>
-            <li>35g rúcula</li>
-            <li>20g apio</li>
-            <li>30g queso cheddar</li>
-            <li>7ml aceite de oliva</li>
+            <li>7 huevos (4 + 3)</li>
+            <li>130g panceta (cortada en cubos) (80g + 50g)</li>
+            <li>25g mantequilla (15g + 10g)</li>
+            <li>170g lechuga (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>85g rúcula (50g + 35g)</li>
+            <li>50g apio (30g + 20g)</li>
+            <li>80g queso cheddar (rallado) (50g + 30g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Limón</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -206,41 +263,28 @@
         </div>
         <div class="preparation"><h4>Preparación:</h4>
         <p>1. Cocinar la panceta en una sartén hasta quedar crujiente. Retirar y reservar. <em>(~8-10 min)</em></p>
-        <p>2. En la misma sartén con la grasa de la panceta, agregar mantequilla. <em>(~3-5 min)</em></p>
-        <p>3. Batir los huevos y agregarlos a la sartén. <em>(~3-5 min)</em></p>
+        <p>2. En la misma sartén con la grasa de la panceta, agregar mantequilla. <em>(~1 min)</em></p>
+        <p>3. Batir los huevos y agregarlos a la sartén. <em>(~1-2 min)</em></p>
         <p>4. Revolver a fuego medio-bajo hasta que estén cremosos. <em>(~3-5 min)</em></p>
-        <p>5. Agregar el queso cheddar y mezclar. <em>(~3-5 min)</em></p>
-        <p>6. Preparar la ensalada verde con todas las hojas y apio. <em>(~5-7 min)</em></p>
-        <p>7. Aderezar la ensalada con aceite de oliva y limón. <em>(~1 min)</em></p>
-        <p>8. Servir los huevos con la panceta por encima y la ensalada al lado. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Huevos revueltos con panceta y ensalada de coles</h2>
+        <p>5. Agregar el queso cheddar y mezclar. <em>(~1 min)</em></p>
+        <p>6. Mientras tanto, preparar la ensalada verde: mezclar lechuga, espinaca, rúcula y apio cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>7. Preparar el aderezo: mezclar aceite de oliva con jugo de limón. <em>(~1 min)</em></p>
+        <p>8. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
+        <p>9. Servir los huevos con la panceta por encima y la ensalada al lado. <em>(~1-2 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="huevos-revueltos-panceta-ensalada-rucula">Huevos revueltos con panceta y ensalada de rúcula</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>4 huevos</li>
-            <li>80g panceta</li>
-            <li>15g mantequilla</li>
-            <li>100g lechuga</li>
-            <li>100g coles de Bruselas (cortadas)</li>
-            <li>100g pimientos</li>
-            <li>50g apio</li>
-            <li>50g queso cheddar</li>
-            <li>10ml aceite de oliva</li>
-            <li>Vinagre de manzana</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>3 huevos</li>
-            <li>50g panceta</li>
-            <li>10g mantequilla</li>
-            <li>70g lechuga</li>
-            <li>70g coles de Bruselas</li>
-            <li>70g pimientos</li>
-            <li>35g apio</li>
-            <li>30g queso cheddar</li>
-            <li>7ml aceite de oliva</li>
+            <li>7 huevos (4 + 3)</li>
+            <li>130g panceta (80g + 50g)</li>
+            <li>25g mantequilla (15g + 10g)</li>
+            <li>170g lechuga (100g + 70g)</li>
+            <li>170g rúcula (100g + 70g)</li>
+            <li>170g pimientos (100g + 70g)</li>
+            <li>85g apio (50g + 35g)</li>
+            <li>80g queso cheddar (50g + 30g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Vinagre de manzana</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -253,33 +297,26 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar la panceta hasta quedar crujiente. <em>(~3-5 min)</em></p>
-        <p>2. Revolver los huevos con mantequilla y queso. <em>(~3-5 min)</em></p>
-        <p>3. Blanquear las coles de Bruselas (2-3 minutos). <em>(~2-3 min)</em></p>
-        <p>4. Preparar la ensalada con lechuga, coles, pimientos y apio. <em>(~5-7 min)</em></p>
-        <p>5. Aderezar con aceite de oliva y vinagre de manzana. <em>(~1 min)</em></p>
-        <p>6. Servir los huevos con la panceta y la ensalada. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Huevos con panceta y verduras al vapor</h2>
+        <p>1. Cocinar la panceta en una sartén hasta quedar crujiente. Retirar y reservar. <em>(~8-10 min)</em></p>
+        <p>2. En la misma sartén con la grasa de la panceta, agregar mantequilla. <em>(~1 min)</em></p>
+        <p>3. Batir los huevos y agregarlos a la sartén. <em>(~1-2 min)</em></p>
+        <p>4. Revolver a fuego medio-bajo hasta que estén cremosos. <em>(~3-5 min)</em></p>
+        <p>5. Agregar el queso cheddar y mezclar. <em>(~1 min)</em></p>
+        <p>6. Mientras tanto, preparar la ensalada: mezclar lechuga, rúcula, pimientos cortados en tiras, y apio cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>7. Preparar el aderezo: mezclar aceite de oliva con vinagre de manzana. <em>(~1 min)</em></p>
+        <p>8. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
+        <p>9. Servir los huevos con la panceta por encima y la ensalada al lado. <em>(~1-2 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="huevos-panceta-verduras-vapor">Huevos con panceta y verduras al vapor</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>4 huevos</li>
-            <li>80g panceta</li>
-            <li>15g mantequilla</li>
-            <li>150g brócoli</li>
-            <li>80g coliflor</li>
-            <li>50g queso de cabra</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>3 huevos</li>
-            <li>50g panceta</li>
-            <li>10g mantequilla</li>
-            <li>100g brócoli</li>
-            <li>60g coliflor</li>
-            <li>30g queso de cabra</li>
+            <li>7 huevos (4 + 3)</li>
+            <li>130g panceta (80g + 50g)</li>
+            <li>25g mantequilla (15g + 10g)</li>
+            <li>250g brócoli (150g + 100g)</li>
+            <li>140g coliflor (80g + 60g)</li>
+            <li>80g queso de cabra (50g + 30g)</li>
             <li>Sal y pimienta</li>
         </ul>
         </div>
@@ -291,39 +328,28 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar la panceta hasta quedar crujiente. <em>(~3-5 min)</em></p>
-        <p>2. Revolver los huevos con mantequilla. <em>(~3-5 min)</em></p>
-        <p>3. Cocinar las verduras al vapor hasta quedar al dente. <em>(~5-7 min)</em></p>
-        <p>4. Servir los huevos con las verduras y panceta. <em>(~1-2 min)</em></p>
-        <p>5. Agregar queso de cabra desmenuzado sobre las verduras. <em>(~3-5 min)</em></p>
-        <hr>
-        <h2>Huevos con panceta y ensalada de kale</h2>
+        <p>1. Cocinar la panceta en una sartén hasta quedar crujiente. Retirar y reservar. <em>(~8-10 min)</em></p>
+        <p>2. Mientras tanto, cortar el brócoli y coliflor en floretes. <em>(~3-5 min)</em></p>
+        <p>3. Cocinar las verduras al vapor 5-7 minutos hasta quedar al dente. <em>(~5-7 min)</em></p>
+        <p>4. En la misma sartén con la grasa de la panceta, agregar mantequilla. <em>(~1 min)</em></p>
+        <p>5. Batir los huevos y agregarlos a la sartén. <em>(~1-2 min)</em></p>
+        <p>6. Revolver a fuego medio-bajo hasta que estén cremosos. <em>(~3-5 min)</em></p>
+        <p>7. Servir los huevos con las verduras al vapor y la panceta por encima. <em>(~1-2 min)</em></p>
+        <p>8. Agregar queso de cabra desmenuzado sobre las verduras. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="huevos-panceta-ensalada-kale">Huevos con panceta y ensalada de kale</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>4 huevos</li>
-            <li>80g panceta</li>
-            <li>15g mantequilla</li>
-            <li>100g kale</li>
-            <li>80g espinaca</li>
-            <li>100g pimientos</li>
-            <li>50g pepino</li>
-            <li>50g queso cheddar</li>
-            <li>10ml aceite de oliva</li>
-            <li>Limón</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>3 huevos</li>
-            <li>50g panceta</li>
-            <li>10g mantequilla</li>
-            <li>70g kale</li>
-            <li>55g espinaca</li>
-            <li>70g pimientos</li>
-            <li>35g pepino</li>
-            <li>30g queso cheddar</li>
-            <li>7ml aceite de oliva</li>
+            <li>7 huevos (4 + 3)</li>
+            <li>130g panceta (80g + 50g)</li>
+            <li>25g mantequilla (15g + 10g)</li>
+            <li>170g kale (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>170g pimientos (100g + 70g)</li>
+            <li>85g pepino (50g + 35g)</li>
+            <li>80g queso cheddar (50g + 30g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Limón</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -332,43 +358,33 @@
         <ul>
             <li><strong>Tiempo total:</strong> 15-18 min</li>
             <li><strong>Tiempo activo:</strong> 12 min</li>
-            <li><strong>Tiempo de cocción:</strong> 8-10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 5-7 min</li>
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar la panceta hasta quedar crujiente. <em>(~3-5 min)</em></p>
-        <p>2. Revolver los huevos con mantequilla y queso. <em>(~3-5 min)</em></p>
-        <p>3. Preparar la ensalada con kale (masajear ligeramente para ablandar), espinaca, pimientos y pepino. <em>(~5-7 min)</em></p>
-        <p>4. Aderezar con aceite de oliva y limón. <em>(~1 min)</em></p>
-        <p>5. Servir los huevos con la panceta y la ensalada. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Huevos revueltos con tocino y ensalada verde</h2>
+        <p>1. Cocinar la panceta en una sartén hasta quedar crujiente. Retirar y reservar. <em>(~8-10 min)</em></p>
+        <p>2. En la misma sartén con la grasa de la panceta, agregar mantequilla. <em>(~1 min)</em></p>
+        <p>3. Batir los huevos y agregarlos a la sartén. <em>(~1-2 min)</em></p>
+        <p>4. Revolver a fuego medio-bajo hasta que estén cremosos. <em>(~3-5 min)</em></p>
+        <p>5. Agregar el queso cheddar y mezclar. <em>(~1 min)</em></p>
+        <p>6. Mientras tanto, preparar la ensalada: masajear el kale ligeramente con las manos para ablandar las hojas (1-2 minutos), luego mezclar con espinaca, pimientos cortados en tiras, y pepino cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>7. Preparar el aderezo: mezclar aceite de oliva con jugo de limón. <em>(~1 min)</em></p>
+        <p>8. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
+        <p>9. Servir los huevos con la panceta por encima y la ensalada al lado. <em>(~1-2 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="huevos-revueltos-tocino-ensalada-verde-cena">Huevos revueltos con tocino y ensalada verde</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>5 huevos</li>
-            <li>100g tocino</li>
-            <li>20g mantequilla</li>
-            <li>100g lechuga</li>
-            <li>80g espinaca</li>
-            <li>50g rúcula</li>
-            <li>30g apio</li>
-            <li>60g queso cheddar</li>
-            <li>10ml aceite de oliva</li>
-            <li>Limón</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>3 huevos</li>
-            <li>65g tocino</li>
-            <li>12g mantequilla</li>
-            <li>70g lechuga</li>
-            <li>55g espinaca</li>
-            <li>35g rúcula</li>
-            <li>20g apio</li>
-            <li>35g queso cheddar</li>
-            <li>7ml aceite de oliva</li>
+            <li>8 huevos (5 + 3)</li>
+            <li>165g tocino (100g + 65g)</li>
+            <li>32g mantequilla (20g + 12g)</li>
+            <li>170g lechuga (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>85g rúcula (50g + 35g)</li>
+            <li>50g apio (30g + 20g)</li>
+            <li>95g queso cheddar (60g + 35g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Limón</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -381,39 +397,29 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el tocino hasta quedar crujiente. <em>(~3-5 min)</em></p>
-        <p>2. Revolver los huevos con mantequilla y queso. <em>(~3-5 min)</em></p>
-        <p>3. Preparar la ensalada verde. <em>(~5-7 min)</em></p>
-        <p>4. Aderezar la ensalada. <em>(~1 min)</em></p>
-        <p>5. Servir los huevos con el tocino y la ensalada. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Atún con ensalada completa y queso mozzarella</h2>
+        <p>1. Cocinar el tocino en una sartén hasta quedar crujiente. Retirar y reservar. <em>(~8-10 min)</em></p>
+        <p>2. En la misma sartén con la grasa del tocino, agregar mantequilla. <em>(~1 min)</em></p>
+        <p>3. Batir los huevos y agregarlos a la sartén. <em>(~1-2 min)</em></p>
+        <p>4. Revolver a fuego medio-bajo hasta que estén cremosos. <em>(~3-5 min)</em></p>
+        <p>5. Agregar el queso cheddar y mezclar. <em>(~1 min)</em></p>
+        <p>6. Mientras tanto, preparar la ensalada verde: mezclar lechuga, espinaca, rúcula y apio cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>7. Preparar el aderezo: mezclar aceite de oliva con jugo de limón. <em>(~1 min)</em></p>
+        <p>8. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
+        <p>9. Servir los huevos con el tocino por encima y la ensalada al lado. <em>(~1-2 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="atun-ensalada-completa-queso-mozzarella-cena">Atún con ensalada completa y queso mozzarella</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>200g atún enlatado en aceite de oliva (escurrido)</li>
-            <li>1/2 aguacate</li>
-            <li>50g queso mozzarella</li>
-            <li>100g rúcula</li>
-            <li>80g espinaca</li>
-            <li>100g pimientos</li>
-            <li>80g tomate cherry</li>
-            <li>80g pepino</li>
-            <li>10ml aceite de oliva</li>
-            <li>Limón</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>130g atún enlatado en aceite de oliva</li>
-            <li>1/4 aguacate</li>
-            <li>30g queso mozzarella</li>
-            <li>70g rúcula</li>
-            <li>55g espinaca</li>
-            <li>70g pimientos</li>
-            <li>55g tomate cherry</li>
-            <li>55g pepino</li>
-            <li>7ml aceite de oliva</li>
+            <li>330g atún enlatado en aceite de oliva (escurrido) (200g + 130g)</li>
+            <li>0.75 aguacates (1/2 + 1/4)</li>
+            <li>80g queso mozzarella (50g + 30g)</li>
+            <li>170g rúcula (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>170g pimientos (100g + 70g)</li>
+            <li>135g tomate cherry (80g + 55g)</li>
+            <li>135g pepino (80g + 55g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Limón</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -422,41 +428,30 @@
         <ul>
             <li><strong>Tiempo total:</strong> 15-20 min</li>
             <li><strong>Tiempo activo:</strong> 10 min</li>
-            <li><strong>Tiempo de cocción:</strong> 4-6 min</li>
+            <li><strong>Tiempo de cocción:</strong> 0 min (no requiere cocción)</li>
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Preparar la ensalada completa mezclando todas las verduras. <em>(~5-7 min)</em></p>
-        <p>2. Agregar el atún escurrido. <em>(~3-5 min)</em></p>
-        <p>3. Agregar aguacate y queso mozzarella en cubos. <em>(~2 min)</em></p>
-        <p>4. Aderezar con aceite de oliva y limón. <em>(~1 min)</em></p>
-        <p>5. Mezclar suavemente y servir. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Solomillo de cerdo con ensalada de kale</h2>
+        <p>1. Escurrir el atún enlatado completamente. <em>(~1-2 min)</em></p>
+        <p>2. Preparar la ensalada completa: mezclar rúcula, espinaca, pimientos cortados en tiras, tomates cherry cortados por la mitad, y pepino cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>3. Preparar el aderezo: mezclar aceite de oliva con jugo de limón. <em>(~1 min)</em></p>
+        <p>4. Agregar el atún escurrido a la ensalada. <em>(~1 min)</em></p>
+        <p>5. Agregar el aguacate cortado en cubos y el queso mozzarella en cubos. <em>(~2 min)</em></p>
+        <p>6. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
+        <p>7. Mezclar suavemente y servir. <em>(~1-2 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="solomillo-cerdo-ensalada-kale">Solomillo de cerdo con ensalada de kale</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>200g solomillo de cerdo</li>
-            <li>1/2 aguacate</li>
-            <li>30g queso parmesano rallado</li>
-            <li>100g kale</li>
-            <li>80g espinaca</li>
-            <li>100g pimientos</li>
-            <li>50g pepino</li>
-            <li>10ml aceite de oliva</li>
-            <li>Vinagre balsámico</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>130g solomillo de cerdo</li>
-            <li>1/4 aguacate</li>
-            <li>20g queso parmesano rallado</li>
-            <li>70g kale</li>
-            <li>55g espinaca</li>
-            <li>70g pimientos</li>
-            <li>35g pepino</li>
-            <li>7ml aceite de oliva</li>
+            <li>330g solomillo de cerdo (200g + 130g)</li>
+            <li>0.75 aguacates (1/2 + 1/4)</li>
+            <li>50g queso parmesano rallado (30g + 20g)</li>
+            <li>170g kale (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>170g pimientos (100g + 70g)</li>
+            <li>85g pepino (50g + 35g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Vinagre balsámico</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -470,32 +465,24 @@
         </div>
         <div class="preparation"><h4>Preparación:</h4>
         <p>1. Sazonar el solomillo con sal y pimienta. <em>(~1-2 min)</em></p>
-        <p>2. Cocinar a la plancha a fuego medio-alto, 4-5 minutos por lado. <em>(~8-10 min)</em></p>
-        <p>3. Dejar reposar 2-3 minutos antes de cortar. <em>(~3-5 min)</em></p>
-        <p>4. Preparar la ensalada: masajear el kale ligeramente para ablandarlo, luego mezclar con espinaca, pimientos y pepino. <em>(~5-7 min)</em></p>
-        <p>5. Aderezar con aceite de oliva y vinagre balsámico. <em>(~1 min)</em></p>
-        <p>6. Servir el cerdo cortado en rodajas con la ensalada, aguacate y queso parmesano. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Solomillo de cerdo con verduras al vapor</h2>
+        <p>2. Cocinar el solomillo a la plancha a fuego medio-alto, 4-5 minutos por lado hasta dorar. <em>(~8-10 min)</em></p>
+        <p>3. Dejar reposar 2-3 minutos antes de cortar. <em>(~2-3 min)</em></p>
+        <p>4. Mientras tanto, preparar la ensalada: masajear el kale ligeramente con las manos para ablandar las hojas (1-2 minutos), luego mezclar con espinaca, pimientos cortados en tiras, y pepino cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>5. Preparar el aderezo: mezclar aceite de oliva con vinagre balsámico. <em>(~1 min)</em></p>
+        <p>6. Servir el cerdo cortado en rodajas sobre la ensalada. <em>(~1-2 min)</em></p>
+        <p>7. Agregar el aguacate cortado en cubos y espolvorear queso parmesano rallado. <em>(~1 min)</em></p>
+        <p>8. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="solomillo-cerdo-verduras-vapor">Solomillo de cerdo con verduras al vapor</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>200g solomillo de cerdo</li>
-            <li>150g brócoli</li>
-            <li>150g coliflor</li>
-            <li>100g espárragos</li>
-            <li>30g queso parmesano rallado</li>
-            <li>20g mantequilla</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>130g solomillo de cerdo</li>
-            <li>100g brócoli</li>
-            <li>100g coliflor</li>
-            <li>65g espárragos</li>
-            <li>20g queso parmesano rallado</li>
-            <li>12g mantequilla</li>
+            <li>330g solomillo de cerdo (200g + 130g)</li>
+            <li>250g brócoli (150g + 100g)</li>
+            <li>250g coliflor (150g + 100g)</li>
+            <li>165g espárragos (100g + 65g)</li>
+            <li>50g queso parmesano rallado (30g + 20g)</li>
+            <li>32g mantequilla (20g + 12g)</li>
             <li>Sal y pimienta</li>
         </ul>
         </div>
@@ -507,32 +494,25 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el cerdo a la plancha. <em>(~10-12 min)</em></p>
-        <p>2. Cocinar las verduras al vapor hasta quedar al dente. <em>(~5-7 min)</em></p>
-        <p>3. Servir el cerdo con las verduras. <em>(~1-2 min)</em></p>
-        <p>4. Agregar mantequilla derretida sobre las verduras. <em>(~3-5 min)</em></p>
-        <p>5. Espolvorear queso parmesano. <em>(~1 min)</em></p>
-        <hr>
-        <h2>Solomillo de cerdo con verduras al vapor y queso</h2>
+        <p>1. Sazonar el solomillo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el solomillo a la plancha a fuego medio-alto, 4-5 minutos por lado hasta dorar. <em>(~8-10 min)</em></p>
+        <p>3. Dejar reposar 2-3 minutos antes de cortar. <em>(~2-3 min)</em></p>
+        <p>4. Mientras tanto, cortar el brócoli y coliflor en floretes, y los espárragos en trozos de 3-4 cm. <em>(~3-5 min)</em></p>
+        <p>5. Cocinar las verduras al vapor 5-7 minutos hasta quedar al dente. <em>(~5-7 min)</em></p>
+        <p>6. Servir el cerdo cortado en rodajas con las verduras al vapor. <em>(~1-2 min)</em></p>
+        <p>7. Agregar mantequilla derretida sobre las verduras. <em>(~1 min)</em></p>
+        <p>8. Espolvorear queso parmesano rallado. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="solomillo-cerdo-verduras-vapor-queso">Solomillo de cerdo con verduras al vapor y queso</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>200g solomillo de cerdo</li>
-            <li>150g brócoli</li>
-            <li>150g coliflor</li>
-            <li>30g queso parmesano rallado</li>
-            <li>20g mantequilla</li>
-            <li>1/4 aguacate</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>130g solomillo de cerdo</li>
-            <li>100g brócoli</li>
-            <li>100g coliflor</li>
-            <li>20g queso parmesano rallado</li>
-            <li>12g mantequilla</li>
-            <li>1/4 aguacate</li>
+            <li>330g solomillo de cerdo (200g + 130g)</li>
+            <li>250g brócoli (150g + 100g)</li>
+            <li>250g coliflor (150g + 100g)</li>
+            <li>50g queso parmesano rallado (30g + 20g)</li>
+            <li>32g mantequilla (20g + 12g)</li>
+            <li>0.5 aguacates (1/4 + 1/4)</li>
             <li>Sal y pimienta</li>
         </ul>
         </div>
@@ -544,35 +524,27 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el cerdo a la plancha. <em>(~10-12 min)</em></p>
-        <p>2. Cocinar las verduras al vapor. <em>(~5-7 min)</em></p>
-        <p>3. Servir con mantequilla, queso parmesano y aguacate. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Lomo de cerdo con ensalada de kale</h2>
+        <p>1. Sazonar el solomillo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el solomillo a la plancha a fuego medio-alto, 4-5 minutos por lado hasta dorar. <em>(~8-10 min)</em></p>
+        <p>3. Dejar reposar 2-3 minutos antes de cortar. <em>(~2-3 min)</em></p>
+        <p>4. Mientras tanto, cortar el brócoli y coliflor en floretes. <em>(~3-5 min)</em></p>
+        <p>5. Cocinar las verduras al vapor 5-7 minutos hasta quedar al dente. <em>(~5-7 min)</em></p>
+        <p>6. Servir el cerdo cortado en rodajas con las verduras al vapor. <em>(~1-2 min)</em></p>
+        <p>7. Agregar mantequilla derretida sobre las verduras. <em>(~1 min)</em></p>
+        <p>8. Espolvorear queso parmesano rallado y agregar aguacate cortado en cubos. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="lomo-cerdo-ensalada-kale">Lomo de cerdo con ensalada de kale</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>200g lomo de cerdo</li>
-            <li>1/2 aguacate</li>
-            <li>30g queso parmesano rallado</li>
-            <li>100g kale</li>
-            <li>80g espinaca</li>
-            <li>100g pimientos</li>
-            <li>50g pepino</li>
-            <li>10ml aceite de oliva</li>
-            <li>Vinagre balsámico</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>130g lomo de cerdo</li>
-            <li>1/4 aguacate</li>
-            <li>20g queso parmesano rallado</li>
-            <li>70g kale</li>
-            <li>55g espinaca</li>
-            <li>70g pimientos</li>
-            <li>35g pepino</li>
-            <li>7ml aceite de oliva</li>
+            <li>330g lomo de cerdo (200g + 130g)</li>
+            <li>0.75 aguacates (1/2 + 1/4)</li>
+            <li>50g queso parmesano rallado (30g + 20g)</li>
+            <li>170g kale (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>170g pimientos (100g + 70g)</li>
+            <li>85g pepino (50g + 35g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Vinagre balsámico</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -585,35 +557,26 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el cerdo a la plancha. <em>(~10-12 min)</em></p>
-        <p>2. Preparar la ensalada de kale (masajear el kale primero). <em>(~5-7 min)</em></p>
-        <p>3. Aderezar y servir con aguacate y queso parmesano. <em>(~1 min)</em></p>
-        <hr>
-        <h2>Pechuga de pollo con ensalada de kale</h2>
+        <p>1. Sazonar el lomo de cerdo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el cerdo a la plancha a fuego medio-alto, 4-5 minutos por lado hasta dorar. <em>(~8-10 min)</em></p>
+        <p>3. Mientras tanto, preparar la ensalada: masajear el kale ligeramente con las manos para ablandar las hojas (1-2 minutos), luego mezclar con espinaca, pimientos cortados en tiras, y pepino cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>4. Preparar el aderezo: mezclar aceite de oliva con vinagre balsámico. <em>(~1 min)</em></p>
+        <p>5. Servir el cerdo cortado en rodajas sobre la ensalada. <em>(~1-2 min)</em></p>
+        <p>6. Agregar el aguacate cortado en cubos y espolvorear queso parmesano rallado. <em>(~1 min)</em></p>
+        <p>7. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="pechuga-pollo-ensalada-kale">Pechuga de pollo con ensalada de kale</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>250g pechuga de pollo</li>
-            <li>1/2 aguacate</li>
-            <li>50g queso mozzarella</li>
-            <li>100g kale</li>
-            <li>80g espinaca</li>
-            <li>100g pimientos</li>
-            <li>50g pepino</li>
-            <li>10ml aceite de oliva</li>
-            <li>Vinagre balsámico</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>160g pechuga de pollo</li>
-            <li>1/4 aguacate</li>
-            <li>30g queso mozzarella</li>
-            <li>70g kale</li>
-            <li>55g espinaca</li>
-            <li>70g pimientos</li>
-            <li>35g pepino</li>
-            <li>7ml aceite de oliva</li>
+            <li>410g pechuga de pollo (250g + 160g)</li>
+            <li>0.75 aguacates (1/2 + 1/4)</li>
+            <li>80g queso mozzarella (50g + 30g)</li>
+            <li>170g kale (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>170g pimientos (100g + 70g)</li>
+            <li>85g pepino (50g + 35g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Vinagre balsámico</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -626,32 +589,24 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em></p>
-        <p>2. Preparar la ensalada de kale (masajear el kale para ablandarlo). <em>(~5-7 min)</em></p>
-        <p>3. Mezclar con espinaca, pimientos y pepino. <em>(~3-5 min)</em></p>
-        <p>4. Aderezar con aceite de oliva y vinagre balsámico. <em>(~1 min)</em></p>
-        <p>5. Servir el pollo con la ensalada, aguacate y queso mozzarella. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Muslo de pollo con verduras al vapor</h2>
+        <p>1. Sazonar la pechuga de pollo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el pollo a la plancha a fuego medio-alto, 5-6 minutos por lado hasta dorar. <em>(~10-12 min)</em></p>
+        <p>3. Mientras tanto, preparar la ensalada: masajear el kale ligeramente con las manos para ablandar las hojas (1-2 minutos), luego mezclar con espinaca, pimientos cortados en tiras, y pepino cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>4. Preparar el aderezo: mezclar aceite de oliva con vinagre balsámico. <em>(~1 min)</em></p>
+        <p>5. Servir el pollo cortado en tiras sobre la ensalada. <em>(~1-2 min)</em></p>
+        <p>6. Agregar el aguacate cortado en cubos y el queso mozzarella en cubos. <em>(~2 min)</em></p>
+        <p>7. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="muslo-pollo-verduras-vapor-cena">Muslo de pollo con verduras al vapor</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>250g muslo de pollo (sin piel)</li>
-            <li>150g brócoli</li>
-            <li>150g coliflor</li>
-            <li>100g espárragos</li>
-            <li>40g queso feta</li>
-            <li>20g mantequilla</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>160g muslo de pollo (sin piel)</li>
-            <li>100g brócoli</li>
-            <li>100g coliflor</li>
-            <li>65g espárragos</li>
-            <li>25g queso feta</li>
-            <li>12g mantequilla</li>
+            <li>410g muslo de pollo (sin piel) (250g + 160g)</li>
+            <li>250g brócoli (150g + 100g)</li>
+            <li>250g coliflor (150g + 100g)</li>
+            <li>165g espárragos (100g + 65g)</li>
+            <li>65g queso feta (40g + 25g)</li>
+            <li>32g mantequilla (20g + 12g)</li>
             <li>Sal y pimienta</li>
         </ul>
         </div>
@@ -663,36 +618,26 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em></p>
-        <p>2. Cocinar las verduras al vapor hasta quedar al dente. <em>(~5-7 min)</em></p>
-        <p>3. Servir con mantequilla derretida sobre las verduras. <em>(~1-2 min)</em></p>
-        <p>4. Agregar queso feta desmenuzado. <em>(~3-5 min)</em></p>
-        <hr>
-        <h2>Muslo de pollo con ensalada de kale</h2>
+        <p>1. Sazonar el muslo de pollo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el pollo a la plancha o en sartén a fuego medio, 6-7 minutos por lado hasta dorar y cocinar completamente. <em>(~12-14 min)</em></p>
+        <p>3. Mientras tanto, cortar el brócoli y coliflor en floretes, y los espárragos en trozos de 3-4 cm. <em>(~3-5 min)</em></p>
+        <p>4. Cocinar las verduras al vapor 5-7 minutos hasta quedar al dente. <em>(~5-7 min)</em></p>
+        <p>5. Servir el pollo cortado en trozos con las verduras al vapor. <em>(~1-2 min)</em></p>
+        <p>6. Agregar mantequilla derretida sobre las verduras. <em>(~1 min)</em></p>
+        <p>7. Espolvorear queso feta desmenuzado. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="muslo-pollo-ensalada-kale">Muslo de pollo con ensalada de kale</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>250g muslo de pollo (sin piel)</li>
-            <li>1/2 aguacate</li>
-            <li>40g queso feta</li>
-            <li>100g kale</li>
-            <li>80g espinaca</li>
-            <li>100g pimientos</li>
-            <li>50g pepino</li>
-            <li>10ml aceite de oliva</li>
-            <li>Vinagre balsámico</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>160g muslo de pollo (sin piel)</li>
-            <li>1/4 aguacate</li>
-            <li>25g queso feta</li>
-            <li>70g kale</li>
-            <li>55g espinaca</li>
-            <li>70g pimientos</li>
-            <li>35g pepino</li>
-            <li>7ml aceite de oliva</li>
+            <li>410g muslo de pollo (sin piel) (250g + 160g)</li>
+            <li>0.75 aguacates (1/2 + 1/4)</li>
+            <li>65g queso feta (40g + 25g)</li>
+            <li>170g kale (100g + 70g)</li>
+            <li>135g espinaca (80g + 55g)</li>
+            <li>170g pimientos (100g + 70g)</li>
+            <li>85g pepino (50g + 35g)</li>
+            <li>17ml aceite de oliva (10ml + 7ml)</li>
             <li>Vinagre balsámico</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -701,39 +646,30 @@
         <ul>
             <li><strong>Tiempo total:</strong> 20-25 min</li>
             <li><strong>Tiempo activo:</strong> 15 min</li>
-            <li><strong>Tiempo de cocción:</strong> 10-12 min</li>
+            <li><strong>Tiempo de cocción:</strong> 12-14 min</li>
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em></p>
-        <p>2. Preparar la ensalada de kale (masajear primero). <em>(~5-7 min)</em></p>
-        <p>3. Aderezar y servir con aguacate y queso feta. <em>(~1 min)</em></p>
-        <hr>
-        <h2>Sopa de atún y verduras</h2>
+        <p>1. Sazonar el muslo de pollo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el pollo a la plancha o en sartén a fuego medio, 6-7 minutos por lado hasta dorar y cocinar completamente. <em>(~12-14 min)</em></p>
+        <p>3. Mientras tanto, preparar la ensalada: masajear el kale ligeramente con las manos para ablandar las hojas (1-2 minutos), luego mezclar con espinaca, pimientos cortados en tiras, y pepino cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>4. Preparar el aderezo: mezclar aceite de oliva con vinagre balsámico. <em>(~1 min)</em></p>
+        <p>5. Servir el pollo cortado en trozos sobre la ensalada. <em>(~1-2 min)</em></p>
+        <p>6. Agregar el aguacate cortado en cubos y el queso feta desmenuzado. <em>(~2 min)</em></p>
+        <p>7. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="sopa-salmon-verduras">Sopa de salmón y verduras</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>500ml caldo de pescado o caldo de huesos</li>
-            <li>150g atún fresco (cortado en cubos)</li>
-            <li>150g calabacín</li>
-            <li>100g espinaca</li>
-            <li>80g apio</li>
-            <li>30g cebolla</li>
-            <li>40g queso parmesano rallado</li>
-            <li>15g mantequilla</li>
-            <li>Limón</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>350ml caldo de pescado o caldo de huesos</li>
-            <li>100g atún fresco</li>
-            <li>100g calabacín</li>
-            <li>70g espinaca</li>
-            <li>55g apio</li>
-            <li>20g cebolla</li>
-            <li>25g queso parmesano rallado</li>
-            <li>10g mantequilla</li>
+            <li>850ml caldo de pescado o caldo de huesos (500ml + 350ml)</li>
+            <li>250g salmón (cortado en cubos) (150g + 100g)</li>
+            <li>250g calabacín (150g + 100g)</li>
+            <li>170g espinaca (100g + 70g)</li>
+            <li>135g apio (80g + 55g)</li>
+            <li>50g cebolla (30g + 20g)</li>
+            <li>65g queso parmesano rallado (40g + 25g)</li>
+            <li>25g mantequilla (15g + 10g)</li>
             <li>Limón</li>
             <li>Sal y pimienta</li>
         </ul>
@@ -746,35 +682,26 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Calentar el caldo en una olla. <em>(~3-5 min)</em></p>
-        <p>2. Agregar cebolla y apio, cocinar 3-4 minutos. <em>(~3-4 min)</em></p>
-        <p>3. Agregar calabacín y cocinar 5 minutos. <em>(~5 min)</em></p>
-        <p>4. Agregar el atún y cocinar 3-4 minutos (no sobrecocinar). <em>(~3-4 min)</em></p>
-        <p>5. Agregar la espinaca y cocinar 1-2 minutos. <em>(~3-5 min)</em></p>
-        <p>6. Agregar mantequilla y mezclar. <em>(~3-5 min)</em></p>
-        <p>7. Sazonar con sal, pimienta y limón. <em>(~1-2 min)</em></p>
-        <p>8. Servir caliente con queso parmesano rallado. <em>(~1-2 min)</em></p>
-        <hr>
-        <h2>Lomo de cerdo con verduras al vapor y queso</h2>
+        <p>1. Calentar el caldo en una olla grande a fuego medio. <em>(~3-5 min)</em></p>
+        <p>2. Agregar la cebolla picada y el apio cortado en rodajas, cocinar 3-4 minutos hasta que la cebolla esté transparente. <em>(~3-4 min)</em></p>
+        <p>3. Agregar el calabacín cortado en cubos y cocinar 5 minutos hasta que esté tierno. <em>(~5 min)</em></p>
+        <p>4. Agregar el salmón cortado en cubos y cocinar 3-4 minutos (no sobrecocinar, el salmón debe quedar tierno). <em>(~3-4 min)</em></p>
+        <p>5. Agregar la espinaca y cocinar 1-2 minutos más hasta que se ablande. <em>(~1-2 min)</em></p>
+        <p>6. Agregar la mantequilla y mezclar hasta que se derrita. <em>(~1 min)</em></p>
+        <p>7. Sazonar con sal, pimienta y jugo de limón al gusto. <em>(~1 min)</em></p>
+        <p>8. Servir caliente en platos hondos. <em>(~1-2 min)</em></p>
+        <p>9. Espolvorear queso parmesano rallado por encima. <em>(~1 min)</em></p>
         </div>
-        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <hr>
+        <h2 id="lomo-cerdo-verduras-vapor-queso">Lomo de cerdo con verduras al vapor y queso</h2>
+        <div class="ingredients"><h4>Ingredientes (Total):</h4>
         <ul>
-            <li>200g lomo de cerdo</li>
-            <li>150g brócoli</li>
-            <li>150g coliflor</li>
-            <li>30g queso parmesano rallado</li>
-            <li>20g mantequilla</li>
-            <li>1/4 aguacate</li>
-            <li>Sal y pimienta</li>
-        </ul>
-        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
-        <ul>
-            <li>130g lomo de cerdo</li>
-            <li>100g brócoli</li>
-            <li>100g coliflor</li>
-            <li>20g queso parmesano rallado</li>
-            <li>12g mantequilla</li>
-            <li>1/4 aguacate</li>
+            <li>330g lomo de cerdo (200g + 130g)</li>
+            <li>250g brócoli (150g + 100g)</li>
+            <li>250g coliflor (150g + 100g)</li>
+            <li>50g queso parmesano rallado (30g + 20g)</li>
+            <li>32g mantequilla (20g + 12g)</li>
+            <li>0.5 aguacates (1/4 + 1/4)</li>
             <li>Sal y pimienta</li>
         </ul>
         </div>
@@ -786,9 +713,14 @@
         </ul>
         </div>
         <div class="preparation"><h4>Preparación:</h4>
-        <p>1. Cocinar el cerdo a la plancha. <em>(~10-12 min)</em></p>
-        <p>2. Cocinar las verduras al vapor. <em>(~5-7 min)</em></p>
-        <p>3. Servir con mantequilla, queso parmesano y aguacate. <em>(~1-2 min)</em></p>
+        <p>1. Sazonar el lomo de cerdo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el cerdo a la plancha a fuego medio-alto, 4-5 minutos por lado hasta dorar. <em>(~8-10 min)</em></p>
+        <p>3. Mientras tanto, cortar el brócoli y coliflor en floretes. <em>(~3-5 min)</em></p>
+        <p>4. Cocinar las verduras al vapor 5-7 minutos hasta quedar al dente. <em>(~5-7 min)</em></p>
+        <p>5. Servir el cerdo cortado en rodajas con las verduras al vapor. <em>(~1-2 min)</em></p>
+        <p>6. Agregar mantequilla derretida sobre las verduras. <em>(~1 min)</em></p>
+        <p>7. Espolvorear queso parmesano rallado y agregar aguacate cortado en cubos. <em>(~1 min)</em></p>
+        </div>
         <hr>
         </div>
         <div class="notes"><h4>Notas generales:</h4>

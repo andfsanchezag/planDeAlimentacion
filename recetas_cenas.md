@@ -46,14 +46,14 @@
 
 ---
 
-## Huevos revueltos con panceta y ensalada de coles
+## Huevos revueltos con panceta y ensalada de rúcula
 
 **Ingredientes (Andrés):**
 - 4 huevos
 - 80g panceta
 - 15g mantequilla
 - 100g lechuga
-- 100g coles de Bruselas (cortadas)
+- 100g rúcula
 - 100g pimientos
 - 50g apio
 - 50g queso cheddar
@@ -66,7 +66,7 @@
 - 50g panceta
 - 10g mantequilla
 - 70g lechuga
-- 70g coles de Bruselas
+- 70g rúcula
 - 70g pimientos
 - 35g apio
 - 30g queso cheddar
@@ -83,8 +83,7 @@
 **Preparación:**
 1. Cocinar la panceta hasta quedar crujiente. <em>(~3-5 min)</em>
 2. Revolver los huevos con mantequilla y queso. <em>(~3-5 min)</em>
-3. Blanquear las coles de Bruselas (2-3 minutos). <em>(~2-3 min)</em>
-4. Preparar la ensalada con lechuga, coles, pimientos y apio. <em>(~5-7 min)</em>
+3. Preparar la ensalada con lechuga, rúcula, pimientos y apio. <em>(~5-7 min)</em>
 5. Aderezar con aceite de oliva y vinagre de manzana. <em>(~1 min)</em>
 6. Servir los huevos con la panceta y la ensalada. <em>(~1-2 min)</em>
 
@@ -517,11 +516,11 @@
 
 ---
 
-## Sopa de atún y verduras
+## Sopa de salmón y verduras
 
 **Ingredientes (Andrés):**
 - 500ml caldo de pescado o caldo de huesos
-- 150g atún fresco (cortado en cubos)
+- 150g salmón (cortado en cubos)
 - 150g calabacín
 - 100g espinaca
 - 80g apio
@@ -533,7 +532,7 @@
 
 **Ingredientes (Geraldyn):**
 - 350ml caldo de pescado o caldo de huesos
-- 100g atún fresco
+- 100g salmón
 - 100g calabacín
 - 70g espinaca
 - 55g apio
@@ -553,7 +552,7 @@
 1. Calentar el caldo en una olla. <em>(~3-5 min)</em>
 2. Agregar cebolla y apio, cocinar 3-4 minutos. <em>(~3-4 min)</em>
 3. Agregar calabacín y cocinar 5 minutos. <em>(~5 min)</em>
-4. Agregar el atún y cocinar 3-4 minutos (no sobrecocinar). <em>(~3-4 min)</em>
+4. Agregar el salmón y cocinar 3-4 minutos (no sobrecocinar). <em>(~3-4 min)</em>
 5. Agregar la espinaca y cocinar 1-2 minutos. <em>(~3-5 min)</em>
 6. Agregar mantequilla y mezclar. <em>(~3-5 min)</em>
 7. Sazonar con sal, pimienta y limón. <em>(~1-2 min)</em>

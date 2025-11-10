@@ -87,6 +87,7 @@ Este documento explica cómo se calculan y evalúan los macronutrientes (proteí
 - Brócoli: ~7g carbohidratos por 100g
 - Coliflor: ~5g carbohidratos por 100g
 - Espinaca: ~4g carbohidratos por 100g
+- Rúcula: ~3.7g carbohidratos por 100g
 - Pimientos: ~5g carbohidratos por 100g
 - Tomate: ~4g carbohidratos por 100g
 - Pepino: ~4g carbohidratos por 100g

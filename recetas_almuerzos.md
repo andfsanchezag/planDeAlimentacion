@@ -1,9 +1,9 @@
 # Recetas de Almuerzos
 
-## Atún con verduras al vapor y queso parmesano
+## Salmón con verduras al vapor y queso parmesano
 
 **Ingredientes (Andrés):**
-- 200g atún fresco
+- 200g salmón
 - 150g brócoli
 - 150g coliflor
 - 100g champiñones
@@ -13,7 +13,7 @@
 - Limón
 
 **Ingredientes (Geraldyn):**
-- 130g atún fresco
+- 130g salmón
 - 100g brócoli
 - 100g coliflor
 - 65g champiñones
@@ -29,21 +29,21 @@
 - **Tiempo de cocción:** 10-12 min
 
 **Preparación:**
-1. Sazonar el atún con sal y pimienta. <em>(~1-2 min)</em>
-2. Cocinar el atún a la plancha 2-3 minutos por lado (dejar el centro rosado). <em>(~10-12 min)</em>
+1. Sazonar el salmón con sal y pimienta. <em>(~1-2 min)</em>
+2. Cocinar el salmón a la plancha 2-3 minutos por lado (dejar el centro rosado). <em>(~10-12 min)</em>
 3. Mientras tanto, cortar el brócoli y coliflor en floretes. <em>(~3-5 min)</em>
 4. Cocinar las verduras al vapor 5-7 minutos hasta quedar al dente. <em>(~5-7 min)</em>
 5. Saltear los champiñones en mantequilla hasta dorar. <em>(~5-7 min)</em>
-6. Servir el atún con las verduras al vapor y champiñones. <em>(~1-2 min)</em>
+6. Servir el salmón con las verduras al vapor y champiñones. <em>(~1-2 min)</em>
 7. Espolvorear queso parmesano y agregar mantequilla derretida sobre las verduras. <em>(~1 min)</em>
 8. Acompañar con limón. <em>(~3-5 min)</em>
 
 ---
 
-## Atún con espárragos y champiñones salteados
+## Salmón con espárragos y champiñones salteados
 
 **Ingredientes (Andrés):**
-- 200g atún fresco
+- 200g salmón
 - 150g espárragos
 - 150g champiñones
 - 40g queso parmesano rallado
@@ -52,7 +52,7 @@
 - Limón
 
 **Ingredientes (Geraldyn):**
-- 130g atún fresco
+- 130g salmón
 - 100g espárragos
 - 100g champiñones
 - 25g queso parmesano rallado
@@ -67,11 +67,11 @@
 - **Tiempo de cocción:** 10-12 min
 
 **Preparación:**
-1. Cocinar el atún a la plancha. <em>(~10-12 min)</em>
+1. Cocinar el salmón a la plancha. <em>(~10-12 min)</em>
 2. Cortar los espárragos en trozos de 3-4 cm. <em>(~3-5 min)</em>
 3. Saltear los espárragos en mantequilla 3-4 minutos. <em>(~5-7 min)</em>
 4. Agregar los champiñones y saltear hasta dorar. <em>(~5-7 min)</em>
-5. Servir el atún con las verduras salteadas. <em>(~1-2 min)</em>
+5. Servir el salmón con las verduras salteadas. <em>(~1-2 min)</em>
 6. Espolvorear queso parmesano. <em>(~1 min)</em>
 7. Acompañar con limón. <em>(~3-5 min)</em>
 
@@ -210,11 +210,11 @@
 
 ---
 
-## Sopa de atún y verduras con queso
+## Sopa de salmón y verduras con queso
 
 **Ingredientes (Andrés):**
 - 500ml caldo de pescado o caldo de huesos
-- 150g atún fresco (cortado en cubos)
+- 150g salmón (cortado en cubos)
 - 150g calabacín (cortado en cubos)
 - 100g espinaca
 - 80g apio
@@ -226,7 +226,7 @@
 
 **Ingredientes (Geraldyn):**
 - 350ml caldo de pescado o caldo de huesos
-- 100g atún fresco
+- 100g salmón
 - 100g calabacín
 - 70g espinaca
 - 55g apio
@@ -246,7 +246,7 @@
 1. Calentar el caldo en una olla. <em>(~3-5 min)</em>
 2. Agregar cebolla y apio, cocinar 3-4 minutos. <em>(~3-4 min)</em>
 3. Agregar calabacín y cocinar 5 minutos. <em>(~5 min)</em>
-4. Agregar el atún y cocinar 3-4 minutos (no sobrecocinar). <em>(~3-4 min)</em>
+4. Agregar el salmón y cocinar 3-4 minutos (no sobrecocinar). <em>(~3-4 min)</em>
 5. Agregar la espinaca y cocinar 1-2 minutos. <em>(~3-5 min)</em>
 6. Agregar mantequilla y mezclar. <em>(~3-5 min)</em>
 7. Sazonar con sal, pimienta y limón. <em>(~1-2 min)</em>
@@ -362,14 +362,14 @@
 
 ---
 
-## Muslo de pollo con ensalada de coles
+## Muslo de pollo con ensalada de rúcula
 
 **Ingredientes (Andrés):**
 - 250g muslo de pollo (sin piel)
 - 1 aguacate completo
 - 40g queso feta
 - 100g lechuga
-- 100g coles de Bruselas (cortadas)
+- 100g rúcula
 - 100g pimientos
 - 50g cebolla morada
 - 15ml aceite de oliva
@@ -381,7 +381,7 @@
 - 1/2 aguacate
 - 25g queso feta
 - 70g lechuga
-- 70g coles de Bruselas
+- 70g rúcula
 - 70g pimientos
 - 35g cebolla morada
 - 10ml aceite de oliva
@@ -396,22 +396,21 @@
 
 **Preparación:**
 1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em>
-2. Blanquear las coles de Bruselas (2-3 minutos). <em>(~2-3 min)</em>
-3. Preparar la ensalada con lechuga, coles, pimientos y cebolla. <em>(~5-7 min)</em>
+2. Preparar la ensalada con lechuga, rúcula, pimientos y cebolla. <em>(~5-7 min)</em>
 4. Servir el pollo con la ensalada. <em>(~1-2 min)</em>
 5. Agregar aguacate y queso feta. <em>(~2 min)</em>
 6. Aderezar con aceite de oliva y vinagre de manzana. <em>(~1 min)</em>
 
 ---
 
-## Pechuga de pollo con ensalada de coles de Bruselas
+## Pechuga de pollo con ensalada de rúcula
 
 **Ingredientes (Andrés):**
 - 250g pechuga de pollo
 - 1/2 aguacate
 - 50g queso mozzarella
 - 100g lechuga
-- 100g coles de Bruselas (cortadas)
+- 100g rúcula
 - 100g pimientos
 - 50g cebolla morada
 - 15ml aceite de oliva
@@ -423,7 +422,7 @@
 - 1/4 aguacate
 - 30g queso mozzarella
 - 70g lechuga
-- 70g coles de Bruselas
+- 70g rúcula
 - 70g pimientos
 - 35g cebolla morada
 - 10ml aceite de oliva
@@ -438,7 +437,6 @@
 
 **Preparación:**
 1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em>
-2. Blanquear las coles de Bruselas. <em>(~2-3 min)</em>
 3. Preparar la ensalada. <em>(~5-7 min)</em>
 4. Servir con aguacate y queso mozzarella. <em>(~1-2 min)</em>
 5. Aderezar al momento de servir. <em>(~1 min)</em>
@@ -484,7 +482,7 @@
 **Notas generales:**
 - Las sopas se pueden preparar con anticipación y calentar al momento de servir.
 - Las verduras al vapor deben quedar al dente para mantener bajo índice glucémico.
-- El atún fresco no debe sobrecocinarse para mantener su textura.
+- El salmón no debe sobrecocinarse para mantener su textura.
 - Los caldos de huesos se pueden preparar en batch y congelar en porciones.
 - Todas las recetas están diseñadas para mantener bajo índice glucémico combinando proteínas, grasas y verduras.
 

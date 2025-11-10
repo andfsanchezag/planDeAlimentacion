@@ -170,13 +170,13 @@
 
 ---
 
-## Pollo a la plancha con ensalada de coles de Bruselas y aguacate
+## Pollo a la plancha con ensalada de rúcula y aguacate
 
 **Ingredientes (Andrés):**
 - 250g pechuga de pollo
 - 1 aguacate completo
 - 50g queso de cabra
-- 100g coles de Bruselas (cortadas por la mitad)
+- 100g rúcula
 - 100g lechuga
 - 100g pimientos
 - 50g cebolla morada
@@ -188,7 +188,7 @@
 - 160g pechuga de pollo
 - 1/2 aguacate
 - 30g queso de cabra
-- 70g coles de Bruselas
+- 70g rúcula
 - 70g lechuga
 - 70g pimientos
 - 35g cebolla morada
@@ -204,8 +204,7 @@
 
 **Preparación:**
 1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em>
-2. Blanquear las coles de Bruselas: hervir 2-3 minutos, luego escurrir y enfriar. <em>(~2-3 min)</em>
-3. Mezclar las coles con lechuga, pimientos y cebolla. <em>(~3-5 min)</em>
+2. Preparar la ensalada mezclando rúcula con lechuga, pimientos y cebolla. <em>(~3-5 min)</em>
 4. Agregar aguacate y queso de cabra. <em>(~2 min)</em>
 5. Aderezar con aceite de oliva y vinagre de manzana. <em>(~1 min)</em>
 
@@ -248,14 +247,14 @@
 
 ---
 
-## Lomo de cerdo con ensalada de coles y aguacate
+## Lomo de cerdo con ensalada de rúcula y aguacate
 
 **Ingredientes (Andrés):**
 - 200g lomo de cerdo
 - 1 aguacate completo
 - 50g queso de cabra
 - 100g lechuga
-- 100g coles de Bruselas (cortadas)
+- 100g rúcula
 - 100g pimientos
 - 30g cebolla morada
 - 15ml aceite de oliva
@@ -267,7 +266,7 @@
 - 1/2 aguacate
 - 30g queso de cabra
 - 70g lechuga
-- 70g coles de Bruselas
+- 70g rúcula
 - 70g pimientos
 - 20g cebolla morada
 - 10ml aceite de oliva
@@ -283,8 +282,7 @@
 **Preparación:**
 1. Sazonar el cerdo con sal y pimienta. <em>(~1-2 min)</em>
 2. Cocinar a la plancha a fuego medio-alto, 4-5 minutos por lado. <em>(~8-10 min)</em>
-3. Blanquear las coles de Bruselas (2-3 minutos en agua hirviendo). <em>(~2-3 min)</em>
-4. Mezclar la ensalada con lechuga, coles, pimientos y cebolla. <em>(~3-5 min)</em>
+3. Preparar la ensalada mezclando rúcula con lechuga, pimientos y cebolla. <em>(~3-5 min)</em>
 5. Servir el cerdo con la ensalada, aguacate y queso de cabra. <em>(~1-2 min)</em>
 6. Aderezar con aceite de oliva y vinagre de manzana. <em>(~1 min)</em>
 
@@ -405,10 +403,10 @@ Similar a la receta anterior, con ensalada mixta variada.
 
 ---
 
-## Atún con ensalada completa y aguacate
+## Salmón con ensalada completa y aguacate
 
 **Ingredientes (Andrés):**
-- 200g atún fresco
+- 200g salmón
 - 1 aguacate completo
 - 50g queso feta
 - 100g rúcula
@@ -421,7 +419,7 @@ Similar a la receta anterior, con ensalada mixta variada.
 - Sal y pimienta
 
 **Ingredientes (Geraldyn):**
-- 130g atún fresco
+- 130g salmón
 - 1/2 aguacate
 - 30g queso feta
 - 70g rúcula
@@ -440,19 +438,19 @@ Similar a la receta anterior, con ensalada mixta variada.
 - **Tiempo de cocción:** 4-6 min
 
 **Preparación:**
-1. Sazonar el atún con sal y pimienta. <em>(~1-2 min)</em>
+1. Sazonar el salmón con sal y pimienta. <em>(~1-2 min)</em>
 2. Cocinar a la plancha 2-3 minutos por lado (dejar el centro rosado). <em>(~10-12 min)</em>
 3. Preparar la ensalada completa con todas las verduras. <em>(~5-7 min)</em>
 4. Agregar aguacate y queso feta. <em>(~2 min)</em>
 5. Aderezar con aceite de oliva y limón. <em>(~1 min)</em>
-6. Servir el atún sobre la ensalada. <em>(~1-2 min)</em>
+6. Servir el salmón sobre la ensalada. <em>(~1-2 min)</em>
 
 ---
 
-## Atún con ensalada de espinaca y aguacate
+## Salmón con ensalada de espinaca y aguacate
 
 **Ingredientes (Andrés):**
-- 200g atún fresco
+- 200g salmón
 - 1 aguacate completo
 - 50g queso feta
 - 200g espinaca fresca
@@ -464,7 +462,7 @@ Similar a la receta anterior, con ensalada mixta variada.
 - Sal y pimienta
 
 **Ingredientes (Geraldyn):**
-- 130g atún fresco
+- 130g salmón
 - 1/2 aguacate
 - 30g queso feta
 - 140g espinaca fresca
@@ -482,7 +480,7 @@ Similar a la receta anterior, con ensalada mixta variada.
 - **Tiempo de cocción:** 4-6 min
 
 **Preparación:**
-1. Cocinar el atún a la plancha. <em>(~10-12 min)</em>
+1. Cocinar el salmón a la plancha. <em>(~10-12 min)</em>
 2. Preparar la ensalada con espinaca como base. <em>(~5-7 min)</em>
 3. Agregar pimientos, tomates y cebolla. <em>(~3-5 min)</em>
 4. Servir con aguacate y queso feta. <em>(~1-2 min)</em>
