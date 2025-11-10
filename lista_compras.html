@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras - Plan de Alimentación</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 15px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+        .week-section {
+            margin-bottom: 50px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border: 2px solid #dee2e6;
+        }
+        .week-title {
+            color: white;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+            text-align: center;
+        }
+        .category {
+            margin-bottom: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #3498db;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .category-title {
+            color: #2c3e50;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        .checklist {
+            list-style: none;
+        }
+        .checklist-item {
+            padding: 12px;
+            margin-bottom: 8px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            transition: all 0.2s;
+        }
+        .checklist-item:hover {
+            background: #e9ecef;
+            transform: translateX(5px);
+        }
+        .checklist-item input[type="checkbox"] {
+            width: 24px;
+            height: 24px;
+            margin-right: 15px;
+            cursor: pointer;
+            accent-color: #3498db;
+            flex-shrink: 0;
+        }
+        .checklist-item label {
+            flex: 1;
+            cursor: pointer;
+            font-size: 1.1em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .checklist-item.checked {
+            opacity: 0.5;
+        }
+        .checklist-item.checked .item-name {
+            text-decoration: line-through;
+            color: #95a5a6;
+        }
+        .item-name {
+            font-weight: 500;
+            color: #2c3e50;
+        }
+        .item-quantity {
+            color: #e74c3c;
+            font-weight: 700;
+            margin-left: 15px;
+            padding: 4px 12px;
+            background: #fff;
+            border-radius: 20px;
+            border: 2px solid #e74c3c;
+            font-size: 0.9em;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 35px;
+            background: #ecf0f1;
+            border-radius: 18px;
+            margin: 20px 0;
+            overflow: hidden;
+            position: relative;
+            border: 2px solid #bdc3c7;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.5s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.1em;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: 700;
+            color: #1976d2;
+            margin-bottom: 5px;
+        }
+        .stat-label {
+            color: #555;
+            font-size: 1em;
+            font-weight: 500;
+        }
+        .reset-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 15px 40px;
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+        }
+        .reset-btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+        }
+        .reset-btn:active {
+            transform: translateY(0);
+        }
+        @media print {
+            body {
+                background: white;
+            }
+            .reset-btn {
+                display: none;
+            }
+            .stats {
+                background: #f0f0f0;
+            }
+            .checklist-item {
+                break-inside: avoid;
+            }
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .week-title {
+                font-size: 1.5em;
+            }
+            .item-quantity {
+                font-size: 0.8em;
+                padding: 3px 8px;
+            }
+            .stats {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 Lista de Compras</h1>
+        <p class="subtitle">Plan de Alimentación - Andrés y Geraldyn | 30 Días</p>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number" id="total-items">0</div>
+                <div class="stat-label">Total Items</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="checked-items">0</div>
+                <div class="stat-label">Comprados</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="progress-percent">0%</div>
+                <div class="stat-label">Progreso</div>
+            </div>
+        </div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill" style="width: 0%">0%</div>
+        </div>
+
+        <div class="week-section" id="week-1">
+            <h2 class="week-title">Semanas 1 y 2</h2>
+    
+            <div class="category">
+                <h3 class="category-title">Proteínas</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Pechuga_de_pollo" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Pechuga_de_pollo">
+                            <span class="item-name">Pechuga de pollo</span>
+                            <span class="item-quantity">2.8 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Muslo_de_pollo_sin_piel" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Muslo_de_pollo_sin_piel">
+                            <span class="item-name">Muslo de pollo (sin piel)</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Lomo_de_cerdo" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Lomo_de_cerdo">
+                            <span class="item-name">Lomo de cerdo</span>
+                            <span class="item-quantity">1.3 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Solomillo_de_cerdo" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Solomillo_de_cerdo">
+                            <span class="item-name">Solomillo de cerdo</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Atún_fresco" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Atún_fresco">
+                            <span class="item-name">Atún fresco</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Atún_enlatado_en_aceite_de_oliva" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Atún_enlatado_en_aceite_de_oliva">
+                            <span class="item-name">Atún enlatado en aceite de oliva</span>
+                            <span class="item-quantity">9 latas</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Huevos" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Huevos">
+                            <span class="item-name">Huevos</span>
+                            <span class="item-quantity">65 unidades</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Tocino" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Tocino">
+                            <span class="item-name">Tocino</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Proteínas_Panceta" onchange="updateProgress()">
+                        <label for="week1_Proteínas_Panceta">
+                            <span class="item-name">Panceta</span>
+                            <span class="item-quantity">700 g</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Lácteos y Quesos</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Lácteos y Quesos_Queso_feta" onchange="updateProgress()">
+                        <label for="week1_Lácteos y Quesos_Queso_feta">
+                            <span class="item-name">Queso feta</span>
+                            <span class="item-quantity">600 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Lácteos y Quesos_Queso_cheddar" onchange="updateProgress()">
+                        <label for="week1_Lácteos y Quesos_Queso_cheddar">
+                            <span class="item-name">Queso cheddar</span>
+                            <span class="item-quantity">700 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Lácteos y Quesos_Queso_parmesano_rallado" onchange="updateProgress()">
+                        <label for="week1_Lácteos y Quesos_Queso_parmesano_rallado">
+                            <span class="item-name">Queso parmesano rallado</span>
+                            <span class="item-quantity">500 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Lácteos y Quesos_Queso_mozzarella" onchange="updateProgress()">
+                        <label for="week1_Lácteos y Quesos_Queso_mozzarella">
+                            <span class="item-name">Queso mozzarella</span>
+                            <span class="item-quantity">600 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Lácteos y Quesos_Queso_de_cabra" onchange="updateProgress()">
+                        <label for="week1_Lácteos y Quesos_Queso_de_cabra">
+                            <span class="item-name">Queso de cabra</span>
+                            <span class="item-quantity">500 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Lácteos y Quesos_Mantequilla" onchange="updateProgress()">
+                        <label for="week1_Lácteos y Quesos_Mantequilla">
+                            <span class="item-name">Mantequilla</span>
+                            <span class="item-quantity">350 g</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Verduras y Vegetales</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Espinaca_fresca" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Espinaca_fresca">
+                            <span class="item-name">Espinaca fresca</span>
+                            <span class="item-quantity">2.2 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Rúcula" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Rúcula">
+                            <span class="item-name">Rúcula</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Lechuga" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Lechuga">
+                            <span class="item-name">Lechuga</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Kale" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Kale">
+                            <span class="item-name">Kale</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Brócoli" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Brócoli">
+                            <span class="item-name">Brócoli</span>
+                            <span class="item-quantity">2.8 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Coliflor" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Coliflor">
+                            <span class="item-name">Coliflor</span>
+                            <span class="item-quantity">2.8 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Coles_de_Bruselas" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Coles_de_Bruselas">
+                            <span class="item-name">Coles de Bruselas</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Pimientos_rojos_verdes_amarillos" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Pimientos_rojos_verdes_amarillos">
+                            <span class="item-name">Pimientos (rojos, verdes, amarillos)</span>
+                            <span class="item-quantity">2.2 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Tomate_cherry" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Tomate_cherry">
+                            <span class="item-name">Tomate cherry</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Pepino" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Pepino">
+                            <span class="item-name">Pepino</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Cebolla_morada" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Cebolla_morada">
+                            <span class="item-name">Cebolla morada</span>
+                            <span class="item-quantity">600 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Champiñones" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Champiñones">
+                            <span class="item-name">Champiñones</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Espárragos" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Espárragos">
+                            <span class="item-name">Espárragos</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Apio" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Apio">
+                            <span class="item-name">Apio</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Verduras y Vegetales_Calabacín" onchange="updateProgress()">
+                        <label for="week1_Verduras y Vegetales_Calabacín">
+                            <span class="item-name">Calabacín</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Frutas</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Frutas_Aguacate" onchange="updateProgress()">
+                        <label for="week1_Frutas_Aguacate">
+                            <span class="item-name">Aguacate</span>
+                            <span class="item-quantity">22 unidades</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Condimentos y Aceites</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Condimentos y Aceites_Aceite_de_oliva" onchange="updateProgress()">
+                        <label for="week1_Condimentos y Aceites_Aceite_de_oliva">
+                            <span class="item-name">Aceite de oliva</span>
+                            <span class="item-quantity">600 ml</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Condimentos y Aceites_Vinagre_balsámico" onchange="updateProgress()">
+                        <label for="week1_Condimentos y Aceites_Vinagre_balsámico">
+                            <span class="item-name">Vinagre balsámico</span>
+                            <span class="item-quantity">300 ml</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Condimentos y Aceites_Vinagre_de_manzana" onchange="updateProgress()">
+                        <label for="week1_Condimentos y Aceites_Vinagre_de_manzana">
+                            <span class="item-name">Vinagre de manzana</span>
+                            <span class="item-quantity">300 ml</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Condimentos y Aceites_Limón" onchange="updateProgress()">
+                        <label for="week1_Condimentos y Aceites_Limón">
+                            <span class="item-name">Limón</span>
+                            <span class="item-quantity">5 unidades</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Condimentos y Aceites_Sal" onchange="updateProgress()">
+                        <label for="week1_Condimentos y Aceites_Sal">
+                            <span class="item-name">Sal</span>
+                            <span class="item-quantity">1 paquete</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Condimentos y Aceites_Pimienta_negra" onchange="updateProgress()">
+                        <label for="week1_Condimentos y Aceites_Pimienta_negra">
+                            <span class="item-name">Pimienta negra</span>
+                            <span class="item-quantity">1 paquete</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Caldos</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Caldos_Caldo_de_huesos_de_pollo" onchange="updateProgress()">
+                        <label for="week1_Caldos_Caldo_de_huesos_de_pollo">
+                            <span class="item-name">Caldo de huesos de pollo</span>
+                            <span class="item-quantity">4.5 litros</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="1">
+                        <input type="checkbox" id="week1_Caldos_Caldo_de_pescado_opcional" onchange="updateProgress()">
+                        <label for="week1_Caldos_Caldo_de_pescado_opcional">
+                            <span class="item-name">Caldo de pescado (opcional)</span>
+                            <span class="item-quantity">2 litros</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+        </div>
+    
+        <div class="week-section" id="week-2">
+            <h2 class="week-title">Semanas 3 y 4</h2>
+    
+            <div class="category">
+                <h3 class="category-title">Proteínas</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Pechuga_de_pollo" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Pechuga_de_pollo">
+                            <span class="item-name">Pechuga de pollo</span>
+                            <span class="item-quantity">2.8 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Muslo_de_pollo_sin_piel" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Muslo_de_pollo_sin_piel">
+                            <span class="item-name">Muslo de pollo (sin piel)</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Lomo_de_cerdo" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Lomo_de_cerdo">
+                            <span class="item-name">Lomo de cerdo</span>
+                            <span class="item-quantity">1.3 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Solomillo_de_cerdo" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Solomillo_de_cerdo">
+                            <span class="item-name">Solomillo de cerdo</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Atún_fresco" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Atún_fresco">
+                            <span class="item-name">Atún fresco</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Atún_enlatado_en_aceite_de_oliva" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Atún_enlatado_en_aceite_de_oliva">
+                            <span class="item-name">Atún enlatado en aceite de oliva</span>
+                            <span class="item-quantity">9 latas</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Huevos" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Huevos">
+                            <span class="item-name">Huevos</span>
+                            <span class="item-quantity">65 unidades</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Tocino" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Tocino">
+                            <span class="item-name">Tocino</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Proteínas_Panceta" onchange="updateProgress()">
+                        <label for="week2_Proteínas_Panceta">
+                            <span class="item-name">Panceta</span>
+                            <span class="item-quantity">700 g</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Lácteos y Quesos</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Lácteos y Quesos_Queso_feta" onchange="updateProgress()">
+                        <label for="week2_Lácteos y Quesos_Queso_feta">
+                            <span class="item-name">Queso feta</span>
+                            <span class="item-quantity">600 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Lácteos y Quesos_Queso_cheddar" onchange="updateProgress()">
+                        <label for="week2_Lácteos y Quesos_Queso_cheddar">
+                            <span class="item-name">Queso cheddar</span>
+                            <span class="item-quantity">700 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Lácteos y Quesos_Queso_parmesano_rallado" onchange="updateProgress()">
+                        <label for="week2_Lácteos y Quesos_Queso_parmesano_rallado">
+                            <span class="item-name">Queso parmesano rallado</span>
+                            <span class="item-quantity">500 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Lácteos y Quesos_Queso_mozzarella" onchange="updateProgress()">
+                        <label for="week2_Lácteos y Quesos_Queso_mozzarella">
+                            <span class="item-name">Queso mozzarella</span>
+                            <span class="item-quantity">600 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Lácteos y Quesos_Queso_de_cabra" onchange="updateProgress()">
+                        <label for="week2_Lácteos y Quesos_Queso_de_cabra">
+                            <span class="item-name">Queso de cabra</span>
+                            <span class="item-quantity">500 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Lácteos y Quesos_Mantequilla" onchange="updateProgress()">
+                        <label for="week2_Lácteos y Quesos_Mantequilla">
+                            <span class="item-name">Mantequilla</span>
+                            <span class="item-quantity">350 g</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Verduras y Vegetales</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Espinaca_fresca" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Espinaca_fresca">
+                            <span class="item-name">Espinaca fresca</span>
+                            <span class="item-quantity">2.2 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Rúcula" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Rúcula">
+                            <span class="item-name">Rúcula</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Lechuga" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Lechuga">
+                            <span class="item-name">Lechuga</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Kale" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Kale">
+                            <span class="item-name">Kale</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Brócoli" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Brócoli">
+                            <span class="item-name">Brócoli</span>
+                            <span class="item-quantity">2.8 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Coliflor" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Coliflor">
+                            <span class="item-name">Coliflor</span>
+                            <span class="item-quantity">2.8 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Coles_de_Bruselas" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Coles_de_Bruselas">
+                            <span class="item-name">Coles de Bruselas</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Pimientos_rojos_verdes_amarillos" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Pimientos_rojos_verdes_amarillos">
+                            <span class="item-name">Pimientos (rojos, verdes, amarillos)</span>
+                            <span class="item-quantity">2.2 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Tomate_cherry" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Tomate_cherry">
+                            <span class="item-name">Tomate cherry</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Pepino" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Pepino">
+                            <span class="item-name">Pepino</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Cebolla_morada" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Cebolla_morada">
+                            <span class="item-name">Cebolla morada</span>
+                            <span class="item-quantity">600 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Champiñones" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Champiñones">
+                            <span class="item-name">Champiñones</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Espárragos" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Espárragos">
+                            <span class="item-name">Espárragos</span>
+                            <span class="item-quantity">1.1 kg</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Apio" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Apio">
+                            <span class="item-name">Apio</span>
+                            <span class="item-quantity">900 g</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Verduras y Vegetales_Calabacín" onchange="updateProgress()">
+                        <label for="week2_Verduras y Vegetales_Calabacín">
+                            <span class="item-name">Calabacín</span>
+                            <span class="item-quantity">1.6 kg</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Frutas</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Frutas_Aguacate" onchange="updateProgress()">
+                        <label for="week2_Frutas_Aguacate">
+                            <span class="item-name">Aguacate</span>
+                            <span class="item-quantity">22 unidades</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Condimentos y Aceites</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Condimentos y Aceites_Aceite_de_oliva" onchange="updateProgress()">
+                        <label for="week2_Condimentos y Aceites_Aceite_de_oliva">
+                            <span class="item-name">Aceite de oliva</span>
+                            <span class="item-quantity">600 ml</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Condimentos y Aceites_Vinagre_balsámico" onchange="updateProgress()">
+                        <label for="week2_Condimentos y Aceites_Vinagre_balsámico">
+                            <span class="item-name">Vinagre balsámico</span>
+                            <span class="item-quantity">300 ml</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Condimentos y Aceites_Vinagre_de_manzana" onchange="updateProgress()">
+                        <label for="week2_Condimentos y Aceites_Vinagre_de_manzana">
+                            <span class="item-name">Vinagre de manzana</span>
+                            <span class="item-quantity">300 ml</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Condimentos y Aceites_Limón" onchange="updateProgress()">
+                        <label for="week2_Condimentos y Aceites_Limón">
+                            <span class="item-name">Limón</span>
+                            <span class="item-quantity">5 unidades</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Condimentos y Aceites_Sal" onchange="updateProgress()">
+                        <label for="week2_Condimentos y Aceites_Sal">
+                            <span class="item-name">Sal</span>
+                            <span class="item-quantity">1 paquete</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Condimentos y Aceites_Pimienta_negra" onchange="updateProgress()">
+                        <label for="week2_Condimentos y Aceites_Pimienta_negra">
+                            <span class="item-name">Pimienta negra</span>
+                            <span class="item-quantity">1 paquete</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h3 class="category-title">Caldos</h3>
+                <ul class="checklist">
+            
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Caldos_Caldo_de_huesos_de_pollo" onchange="updateProgress()">
+                        <label for="week2_Caldos_Caldo_de_huesos_de_pollo">
+                            <span class="item-name">Caldo de huesos de pollo</span>
+                            <span class="item-quantity">4.5 litros</span>
+                        </label>
+                    </li>
+                
+                    <li class="checklist-item" data-week="2">
+                        <input type="checkbox" id="week2_Caldos_Caldo_de_pescado_opcional" onchange="updateProgress()">
+                        <label for="week2_Caldos_Caldo_de_pescado_opcional">
+                            <span class="item-name">Caldo de pescado (opcional)</span>
+                            <span class="item-quantity">2 litros</span>
+                        </label>
+                    </li>
+                
+                </ul>
+            </div>
+            
+        </div>
+    
+        <button class="reset-btn" onclick="resetAll()">🔄 Reiniciar Lista Completa</button>
+    </div>
+    
+    <script>
+        function updateProgress() {
+            const allItems = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+            const checkedItems = document.querySelectorAll('.checklist-item input[type="checkbox"]:checked');
+            
+            const total = allItems.length;
+            const checked = checkedItems.length;
+            const percent = total > 0 ? Math.round((checked / total) * 100) : 0;
+            
+            document.getElementById('total-items').textContent = total;
+            document.getElementById('checked-items').textContent = checked;
+            document.getElementById('progress-percent').textContent = percent + '%';
+            document.getElementById('progress-fill').style.width = percent + '%';
+            document.getElementById('progress-fill').textContent = percent + '%';
+            
+            // Marcar items como checked visualmente
+            allItems.forEach(checkbox => {
+                const item = checkbox.closest('.checklist-item');
+                if (checkbox.checked) {
+                    item.classList.add('checked');
+                } else {
+                    item.classList.remove('checked');
+                }
+            });
+            
+            // Guardar estado en localStorage
+            saveState();
+        }
+        
+        function saveState() {
+            const state = {};
+            document.querySelectorAll('.checklist-item input[type="checkbox"]').forEach(checkbox => {
+                state[checkbox.id] = checkbox.checked;
+            });
+            localStorage.setItem('shoppingListState', JSON.stringify(state));
+        }
+        
+        function loadState() {
+            const saved = localStorage.getItem('shoppingListState');
+            if (saved) {
+                try {
+                    const state = JSON.parse(saved);
+                    Object.keys(state).forEach(id => {
+                        const checkbox = document.getElementById(id);
+                        if (checkbox) {
+                            checkbox.checked = state[id];
+                        }
+                    });
+                    updateProgress();
+                } catch (e) {
+                    console.error('Error loading state:', e);
+                }
+            }
+        }
+        
+        function resetAll() {
+            if (confirm('¿Estás seguro de que quieres reiniciar toda la lista de compras?')) {
+                document.querySelectorAll('.checklist-item input[type="checkbox"]').forEach(checkbox => {
+                    checkbox.checked = false;
+                });
+                localStorage.removeItem('shoppingListState');
+                updateProgress();
+            }
+        }
+        
+        // Cargar estado al iniciar
+        window.addEventListener('DOMContentLoaded', function() {
+            loadState();
+            // Actualizar contador inicial
+            const allItems = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+            document.getElementById('total-items').textContent = allItems.length;
+        });
+    </script>
+</body>
+</html>

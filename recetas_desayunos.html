@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetas de Desayunos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            font-size: 2.8em;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 2.2em;
+            border-left: 5px solid #3498db;
+            padding-left: 20px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+            font-weight: 600;
+        }
+        h4 {
+            color: #666;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        ul, ol {
+            margin-left: 35px;
+            margin-bottom: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+        strong {
+            color: #2c3e50;
+            font-weight: 700;
+        }
+        em {
+            color: #e74c3c;
+            font-style: italic;
+            font-weight: 600;
+        }
+        hr {
+            border: none;
+            border-top: 3px solid #ecf0f1;
+            margin: 40px 0;
+        }
+        .macro-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .recipe-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border: 2px solid #dee2e6;
+        }
+        .ingredients {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #4caf50;
+        }
+        .preparation {
+            background: #fff3e0;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #ff9800;
+        }
+        .time-box {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #2196f3;
+        }
+        .time-box ul {
+            margin: 10px 0;
+        }
+        .time-box li {
+            margin-bottom: 5px;
+        }
+        .notes {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #2196f3;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 25px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.6em;
+            }
+            h3 {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Recetas de Desayunos</h1>
+        <h2>Pollo a la plancha con ensalada mediterránea y aguacate</h2>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>250g pechuga de pollo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso feta</li>
+            <li>100g espinaca</li>
+            <li>50g rúcula</li>
+            <li>100g pimientos (rojos, verdes, amarillos)</li>
+            <li>80g tomate cherry</li>
+            <li>30g cebolla morada</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre balsámico al gusto</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>160g pechuga de pollo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso feta</li>
+            <li>70g espinaca</li>
+            <li>35g rúcula</li>
+            <li>70g pimientos</li>
+            <li>55g tomate cherry</li>
+            <li>20g cebolla morada</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre balsámico al gusto</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 20-25 min</li>
+            <li><strong>Tiempo activo:</strong> 15 min</li>
+            <li><strong>Tiempo de cocción:</strong> 10-12 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Sazonar el pollo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar el pollo a la plancha a fuego medio-alto, 5-6 minutos por lado hasta dorar. <em>(~10-12 min)</em></p>
+        <p>3. Mientras tanto, preparar la ensalada: mezclar espinaca, rúcula, pimientos cortados en tiras, tomates cherry cortados por la mitad, y cebolla morada en rodajas finas. <em>(~5-7 min)</em></p>
+        <p>4. Preparar el aderezo: mezclar aceite de oliva con vinagre balsámico. <em>(~2 min)</em></p>
+        <p>5. Servir el pollo cortado en tiras sobre la ensalada. <em>(~1-2 min)</em></p>
+        <p>6. Agregar el aguacate cortado en cubos y el queso feta desmenuzado. <em>(~2 min)</em></p>
+        <p>7. Aderezar la ensalada justo antes de servir. <em>(~1 min)</em></p>
+        </div>
+        <div class="notes"><h4>Notas: El orden de consumo recomendado es: verduras primero, luego proteína con grasas para mantener bajo índice glucémico.</h4>
+        <hr>
+        <h2>Pollo a la plancha con ensalada de rúcula y aguacate</h2>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>250g pechuga de pollo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso feta</li>
+            <li>150g rúcula</li>
+            <li>100g espinaca</li>
+            <li>100g pimientos</li>
+            <li>50g pepino</li>
+            <li>15ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>160g pechuga de pollo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso feta</li>
+            <li>105g rúcula</li>
+            <li>70g espinaca</li>
+            <li>70g pimientos</li>
+            <li>35g pepino</li>
+            <li>10ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 20-25 min</li>
+            <li><strong>Tiempo activo:</strong> 15 min</li>
+            <li><strong>Tiempo de cocción:</strong> 10-12 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Sazonar y cocinar el pollo a la plancha como en la receta anterior. <em>(~10-12 min)</em></p>
+        <p>2. Preparar la ensalada con rúcula, espinaca, pimientos, y pepino cortado en rodajas. <em>(~5-7 min)</em></p>
+        <p>3. Aderezar con aceite de oliva y limón. <em>(~1 min)</em></p>
+        <p>4. Servir el pollo sobre la ensalada con aguacate y queso feta. <em>(~1-2 min)</em></p>
+        <hr>
+        <h2>Pollo a la plancha con ensalada mixta y aguacate</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>250g pechuga de pollo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso mozzarella</li>
+            <li>100g lechuga</li>
+            <li>50g rúcula</li>
+            <li>100g pimientos</li>
+            <li>80g pepino</li>
+            <li>30g cebolla morada</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>160g pechuga de pollo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso mozzarella</li>
+            <li>70g lechuga</li>
+            <li>35g rúcula</li>
+            <li>70g pimientos</li>
+            <li>55g pepino</li>
+            <li>20g cebolla morada</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 20-25 min</li>
+            <li><strong>Tiempo activo:</strong> 15 min</li>
+            <li><strong>Tiempo de cocción:</strong> 10-12 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em></p>
+        <p>2. Mezclar todas las verduras para la ensalada. <em>(~3-5 min)</em></p>
+        <p>3. Agregar aguacate y queso mozzarella en cubos. <em>(~2 min)</em></p>
+        <p>4. Aderezar con aceite de oliva y vinagre balsámico. <em>(~1 min)</em></p>
+        <hr>
+        <h2>Pollo a la plancha con ensalada de espinaca y aguacate</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>250g pechuga de pollo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso feta</li>
+            <li>200g espinaca fresca</li>
+            <li>100g pimientos</li>
+            <li>80g tomate cherry</li>
+            <li>20g cebolla morada</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>160g pechuga de pollo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso feta</li>
+            <li>140g espinaca fresca</li>
+            <li>70g pimientos</li>
+            <li>55g tomate cherry</li>
+            <li>15g cebolla morada</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 20-25 min</li>
+            <li><strong>Tiempo activo:</strong> 15 min</li>
+            <li><strong>Tiempo de cocción:</strong> 10-12 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em></p>
+        <p>2. Preparar la ensalada con espinaca como base. <em>(~5-7 min)</em></p>
+        <p>3. Agregar pimientos, tomates cherry y cebolla. <em>(~3-5 min)</em></p>
+        <p>4. Servir con aguacate y queso feta. <em>(~1-2 min)</em></p>
+        <p>5. Aderezar al momento de servir. <em>(~1 min)</em></p>
+        <hr>
+        <h2>Pollo a la plancha con ensalada de coles de Bruselas y aguacate</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>250g pechuga de pollo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso de cabra</li>
+            <li>100g coles de Bruselas (cortadas por la mitad)</li>
+            <li>100g lechuga</li>
+            <li>100g pimientos</li>
+            <li>50g cebolla morada</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre de manzana</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>160g pechuga de pollo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso de cabra</li>
+            <li>70g coles de Bruselas</li>
+            <li>70g lechuga</li>
+            <li>70g pimientos</li>
+            <li>35g cebolla morada</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre de manzana</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 20-25 min</li>
+            <li><strong>Tiempo activo:</strong> 15 min</li>
+            <li><strong>Tiempo de cocción:</strong> 10-12 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em></p>
+        <p>2. Blanquear las coles de Bruselas: hervir 2-3 minutos, luego escurrir y enfriar. <em>(~2-3 min)</em></p>
+        <p>3. Mezclar las coles con lechuga, pimientos y cebolla. <em>(~3-5 min)</em></p>
+        <p>4. Agregar aguacate y queso de cabra. <em>(~2 min)</em></p>
+        <p>5. Aderezar con aceite de oliva y vinagre de manzana. <em>(~1 min)</em></p>
+        <hr>
+        <h2>Pollo a la plancha con verduras salteadas y queso</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>250g pechuga de pollo</li>
+            <li>1/2 aguacate</li>
+            <li>50g queso parmesano rallado</li>
+            <li>150g brócoli</li>
+            <li>150g coliflor</li>
+            <li>120g champiñones</li>
+            <li>25g mantequilla</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>160g pechuga de pollo</li>
+            <li>1/4 aguacate</li>
+            <li>30g queso parmesano rallado</li>
+            <li>100g brócoli</li>
+            <li>100g coliflor</li>
+            <li>80g champiñones</li>
+            <li>15g mantequilla</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 15-20 min</li>
+            <li><strong>Tiempo activo:</strong> 12 min</li>
+            <li><strong>Tiempo de cocción:</strong> 8-10 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el pollo a la plancha. <em>(~10-12 min)</em></p>
+        <p>2. Saltear las verduras en mantequilla: primero champiñones, luego brócoli y coliflor. <em>(~5-7 min)</em></p>
+        <p>3. Cocinar al dente (5-7 minutos). <em>(~3-5 min)</em></p>
+        <p>4. Servir el pollo con las verduras salteadas. <em>(~1-2 min)</em></p>
+        <p>5. Espolvorear queso parmesano y agregar aguacate. <em>(~2 min)</em></p>
+        <hr>
+        <h2>Lomo de cerdo con ensalada de coles y aguacate</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>200g lomo de cerdo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso de cabra</li>
+            <li>100g lechuga</li>
+            <li>100g coles de Bruselas (cortadas)</li>
+            <li>100g pimientos</li>
+            <li>30g cebolla morada</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre de manzana</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>130g lomo de cerdo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso de cabra</li>
+            <li>70g lechuga</li>
+            <li>70g coles de Bruselas</li>
+            <li>70g pimientos</li>
+            <li>20g cebolla morada</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre de manzana</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 18-22 min</li>
+            <li><strong>Tiempo activo:</strong> 12 min</li>
+            <li><strong>Tiempo de cocción:</strong> 8-10 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Sazonar el cerdo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar a la plancha a fuego medio-alto, 4-5 minutos por lado. <em>(~8-10 min)</em></p>
+        <p>3. Blanquear las coles de Bruselas (2-3 minutos en agua hirviendo). <em>(~2-3 min)</em></p>
+        <p>4. Mezclar la ensalada con lechuga, coles, pimientos y cebolla. <em>(~3-5 min)</em></p>
+        <p>5. Servir el cerdo con la ensalada, aguacate y queso de cabra. <em>(~1-2 min)</em></p>
+        <p>6. Aderezar con aceite de oliva y vinagre de manzana. <em>(~1 min)</em></p>
+        <hr>
+        <h2>Solomillo de cerdo con ensalada mediterránea</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>200g solomillo de cerdo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso de cabra</li>
+            <li>100g lechuga</li>
+            <li>100g rúcula</li>
+            <li>100g pimientos</li>
+            <li>60g tomate cherry</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>130g solomillo de cerdo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso de cabra</li>
+            <li>70g lechuga</li>
+            <li>70g rúcula</li>
+            <li>70g pimientos</li>
+            <li>40g tomate cherry</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 18-22 min</li>
+            <li><strong>Tiempo activo:</strong> 12 min</li>
+            <li><strong>Tiempo de cocción:</strong> 8-10 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el solomillo a la plancha (4-5 minutos por lado). <em>(~8-10 min)</em></p>
+        <p>2. Dejar reposar 2-3 minutos antes de cortar. <em>(~3-5 min)</em></p>
+        <p>3. Preparar la ensalada mediterránea con todas las verduras. <em>(~5-7 min)</em></p>
+        <p>4. Agregar aguacate y queso de cabra. <em>(~2 min)</em></p>
+        <p>5. Aderezar y servir con el cerdo cortado en rodajas. <em>(~1 min)</em></p>
+        <hr>
+        <h2>Solomillo de cerdo con ensalada mixta y aguacate</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>200g solomillo de cerdo</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso de cabra</li>
+            <li>100g lechuga</li>
+            <li>50g rúcula</li>
+            <li>100g pimientos</li>
+            <li>80g pepino</li>
+            <li>30g cebolla morada</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>130g solomillo de cerdo</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso de cabra</li>
+            <li>70g lechuga</li>
+            <li>35g rúcula</li>
+            <li>70g pimientos</li>
+            <li>55g pepino</li>
+            <li>20g cebolla morada</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 18-22 min</li>
+            <li><strong>Tiempo activo:</strong> 12 min</li>
+            <li><strong>Tiempo de cocción:</strong> 8-10 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>Similar a la receta anterior, con ensalada mixta variada.</p>
+        <hr>
+        <h2>Lomo de cerdo con verduras salteadas</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>200g lomo de cerdo</li>
+            <li>1/2 aguacate</li>
+            <li>50g queso parmesano rallado</li>
+            <li>150g brócoli</li>
+            <li>150g coliflor</li>
+            <li>120g champiñones</li>
+            <li>25g mantequilla</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>130g lomo de cerdo</li>
+            <li>1/4 aguacate</li>
+            <li>30g queso parmesano rallado</li>
+            <li>100g brócoli</li>
+            <li>100g coliflor</li>
+            <li>80g champiñones</li>
+            <li>15g mantequilla</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 15-20 min</li>
+            <li><strong>Tiempo activo:</strong> 12 min</li>
+            <li><strong>Tiempo de cocción:</strong> 8-10 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el cerdo a la plancha. <em>(~10-12 min)</em></p>
+        <p>2. Saltear las verduras en mantequilla hasta quedar al dente. <em>(~5-7 min)</em></p>
+        <p>3. Servir con queso parmesano y aguacate. <em>(~1-2 min)</em></p>
+        <hr>
+        <h2>Atún con ensalada completa y aguacate</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>200g atún fresco</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso feta</li>
+            <li>100g rúcula</li>
+            <li>80g espinaca</li>
+            <li>100g pimientos</li>
+            <li>80g tomate cherry</li>
+            <li>80g pepino</li>
+            <li>15ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>130g atún fresco</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso feta</li>
+            <li>70g rúcula</li>
+            <li>55g espinaca</li>
+            <li>70g pimientos</li>
+            <li>55g tomate cherry</li>
+            <li>55g pepino</li>
+            <li>10ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 15-20 min</li>
+            <li><strong>Tiempo activo:</strong> 10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 4-6 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Sazonar el atún con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar a la plancha 2-3 minutos por lado (dejar el centro rosado). <em>(~10-12 min)</em></p>
+        <p>3. Preparar la ensalada completa con todas las verduras. <em>(~5-7 min)</em></p>
+        <p>4. Agregar aguacate y queso feta. <em>(~2 min)</em></p>
+        <p>5. Aderezar con aceite de oliva y limón. <em>(~1 min)</em></p>
+        <p>6. Servir el atún sobre la ensalada. <em>(~1-2 min)</em></p>
+        <hr>
+        <h2>Atún con ensalada de espinaca y aguacate</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>200g atún fresco</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso feta</li>
+            <li>200g espinaca fresca</li>
+            <li>100g pimientos</li>
+            <li>80g tomate cherry</li>
+            <li>20g cebolla morada</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>130g atún fresco</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso feta</li>
+            <li>140g espinaca fresca</li>
+            <li>70g pimientos</li>
+            <li>55g tomate cherry</li>
+            <li>15g cebolla morada</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 15-20 min</li>
+            <li><strong>Tiempo activo:</strong> 10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 4-6 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el atún a la plancha. <em>(~10-12 min)</em></p>
+        <p>2. Preparar la ensalada con espinaca como base. <em>(~5-7 min)</em></p>
+        <p>3. Agregar pimientos, tomates y cebolla. <em>(~3-5 min)</em></p>
+        <p>4. Servir con aguacate y queso feta. <em>(~1-2 min)</em></p>
+        <p>5. Aderezar al momento de servir. <em>(~1 min)</em></p>
+        <hr>
+        <h2>Huevos revueltos con tocino y verduras salteadas</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>5 huevos</li>
+            <li>100g tocino (cortado en tiras)</li>
+            <li>20g mantequilla</li>
+            <li>150g espinaca</li>
+            <li>120g champiñones</li>
+            <li>60g queso cheddar (rallado)</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>3 huevos</li>
+            <li>65g tocino</li>
+            <li>12g mantequilla</li>
+            <li>100g espinaca</li>
+            <li>80g champiñones</li>
+            <li>35g queso cheddar</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 12-15 min</li>
+            <li><strong>Tiempo activo:</strong> 10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 5-7 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el tocino en una sartén hasta quedar crujiente. Retirar y reservar. <em>(~8-10 min)</em></p>
+        <p>2. En la misma sartén con la grasa del tocino, saltear los champiñones. <em>(~5-7 min)</em></p>
+        <p>3. Agregar la espinaca y saltear hasta que se ablande. <em>(~5-7 min)</em></p>
+        <p>4. Retirar las verduras y reservar. <em>(~3-5 min)</em></p>
+        <p>5. En la misma sartén, agregar mantequilla y batir los huevos. <em>(~3-5 min)</em></p>
+        <p>6. Revolver los huevos a fuego medio-bajo hasta que estén cremosos. <em>(~3-5 min)</em></p>
+        <p>7. Agregar el queso cheddar y mezclar. <em>(~3-5 min)</em></p>
+        <p>8. Servir los huevos con las verduras salteadas y el tocino por encima. <em>(~1-2 min)</em></p>
+        <hr>
+        <h2>Huevos revueltos con tocino y champiñones</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>5 huevos</li>
+            <li>100g tocino</li>
+            <li>20g mantequilla</li>
+            <li>150g champiñones</li>
+            <li>100g espinaca</li>
+            <li>60g queso cheddar</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>3 huevos</li>
+            <li>65g tocino</li>
+            <li>12g mantequilla</li>
+            <li>100g champiñones</li>
+            <li>70g espinaca</li>
+            <li>35g queso cheddar</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 12-15 min</li>
+            <li><strong>Tiempo activo:</strong> 10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 5-7 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el tocino hasta quedar crujiente. Retirar. <em>(~3-5 min)</em></p>
+        <p>2. Saltear los champiñones en la grasa del tocino hasta dorar. <em>(~5-7 min)</em></p>
+        <p>3. Agregar la espinaca y saltear brevemente. <em>(~5-7 min)</em></p>
+        <p>4. Retirar las verduras. <em>(~3-5 min)</em></p>
+        <p>5. Revolver los huevos con mantequilla. <em>(~3-5 min)</em></p>
+        <p>6. Agregar queso cheddar al final. <em>(~3-5 min)</em></p>
+        <p>7. Servir con las verduras y el tocino. <em>(~1-2 min)</em></p>
+        <hr>
+        <h2>Huevos revueltos con tocino y ensalada verde</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>5 huevos</li>
+            <li>100g tocino</li>
+            <li>20g mantequilla</li>
+            <li>100g lechuga</li>
+            <li>80g espinaca</li>
+            <li>50g rúcula</li>
+            <li>30g apio</li>
+            <li>60g queso cheddar</li>
+            <li>10ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>3 huevos</li>
+            <li>65g tocino</li>
+            <li>12g mantequilla</li>
+            <li>70g lechuga</li>
+            <li>55g espinaca</li>
+            <li>35g rúcula</li>
+            <li>20g apio</li>
+            <li>35g queso cheddar</li>
+            <li>7ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 12-15 min</li>
+            <li><strong>Tiempo activo:</strong> 10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 5-7 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Cocinar el tocino hasta quedar crujiente. <em>(~3-5 min)</em></p>
+        <p>2. Revolver los huevos con mantequilla y queso. <em>(~3-5 min)</em></p>
+        <p>3. Preparar la ensalada verde con todas las hojas. <em>(~5-7 min)</em></p>
+        <p>4. Aderezar la ensalada con aceite de oliva y limón. <em>(~1 min)</em></p>
+        <p>5. Servir los huevos con el tocino y la ensalada al lado. <em>(~1-2 min)</em></p>
+        <hr>
+        <h2>Huevos revueltos con panceta y verduras salteadas</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>5 huevos</li>
+            <li>80g panceta (cortada en cubos)</li>
+            <li>20g mantequilla</li>
+            <li>150g espinaca</li>
+            <li>120g champiñones</li>
+            <li>60g queso cheddar</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>3 huevos</li>
+            <li>50g panceta</li>
+            <li>12g mantequilla</li>
+            <li>100g espinaca</li>
+            <li>80g champiñones</li>
+            <li>35g queso cheddar</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 12-15 min</li>
+            <li><strong>Tiempo activo:</strong> 10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 5-7 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>Similar a la receta con tocino, usando panceta en lugar de tocino.</p>
+        <hr>
+        <h2>Huevos revueltos con panceta y ensalada verde</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>4 huevos</li>
+            <li>80g panceta</li>
+            <li>15g mantequilla</li>
+            <li>100g lechuga</li>
+            <li>80g espinaca</li>
+            <li>50g rúcula</li>
+            <li>30g apio</li>
+            <li>50g queso cheddar</li>
+            <li>10ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>3 huevos</li>
+            <li>50g panceta</li>
+            <li>10g mantequilla</li>
+            <li>70g lechuga</li>
+            <li>55g espinaca</li>
+            <li>35g rúcula</li>
+            <li>20g apio</li>
+            <li>30g queso cheddar</li>
+            <li>7ml aceite de oliva</li>
+            <li>Limón</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 12-15 min</li>
+            <li><strong>Tiempo activo:</strong> 10 min</li>
+            <li><strong>Tiempo de cocción:</strong> 5-7 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>Similar a la receta anterior con tocino, usando panceta.</p>
+        <hr>
+        <h2>Muslo de pollo con ensalada mediterránea</h2>
+        </div>
+        <div class="ingredients"><h4>Ingredientes (Andrés):</h4>
+        <ul>
+            <li>250g muslo de pollo (sin piel)</li>
+            <li>1 aguacate completo</li>
+            <li>50g queso de cabra</li>
+            <li>100g lechuga</li>
+            <li>100g rúcula</li>
+            <li>100g pimientos</li>
+            <li>60g tomate cherry</li>
+            <li>15ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        <div class="ingredients"><h4>Ingredientes (Geraldyn):</h4>
+        <ul>
+            <li>160g muslo de pollo (sin piel)</li>
+            <li>1/2 aguacate</li>
+            <li>30g queso de cabra</li>
+            <li>70g lechuga</li>
+            <li>70g rúcula</li>
+            <li>70g pimientos</li>
+            <li>40g tomate cherry</li>
+            <li>10ml aceite de oliva</li>
+            <li>Vinagre balsámico</li>
+            <li>Sal y pimienta</li>
+        </ul>
+        </div>
+        <div class="time-box"><h4>Tiempo de preparación:</h4>
+        <ul>
+            <li><strong>Tiempo total:</strong> 20-25 min</li>
+            <li><strong>Tiempo activo:</strong> 15 min</li>
+            <li><strong>Tiempo de cocción:</strong> 10-12 min</li>
+        </ul>
+        </div>
+        <div class="preparation"><h4>Preparación:</h4>
+        <p>1. Sazonar el muslo de pollo con sal y pimienta. <em>(~1-2 min)</em></p>
+        <p>2. Cocinar a la plancha o en sartén a fuego medio, 6-7 minutos por lado. <em>(~12-14 min)</em></p>
+        <p>3. Preparar la ensalada mediterránea. <em>(~5-7 min)</em></p>
+        <p>4. Servir el pollo con la ensalada, aguacate y queso de cabra. <em>(~1-2 min)</em></p>
+        <p>5. Aderezar al momento de servir. <em>(~1 min)</em></p>
+        <hr>
+        </div>
+        <div class="notes"><h4>Notas generales:</h4>
+        <ul>
+            <li>Todas las recetas están diseñadas para mantener bajo índice glucémico.</li>
+            <li>El orden de consumo recomendado: verduras primero, luego proteína con grasas.</li>
+            <li>Los aderezos se agregan al momento de servir para mantener la textura de las verduras.</li>
+            <li>Las proteínas se cocinan a la plancha o sartén para evitar exceso de grasa.</li>
+            <li>Las verduras se cocinan al dente para mantener nutrientes y bajo índice glucémico.</li>
+        </ul>
+        </div>
+    </div>
+</body>
+</html>

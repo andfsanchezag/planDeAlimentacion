@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balance de Nutrientes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            font-size: 2.8em;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 2.2em;
+            border-left: 5px solid #3498db;
+            padding-left: 20px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+            font-weight: 600;
+        }
+        h4 {
+            color: #666;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        ul, ol {
+            margin-left: 35px;
+            margin-bottom: 25px;
+        }
+        li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+        }
+        strong {
+            color: #2c3e50;
+            font-weight: 700;
+        }
+        em {
+            color: #e74c3c;
+            font-style: italic;
+            font-weight: 600;
+        }
+        hr {
+            border: none;
+            border-top: 3px solid #ecf0f1;
+            margin: 40px 0;
+        }
+        .macro-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .recipe-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border: 2px solid #dee2e6;
+        }
+        .ingredients {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #4caf50;
+        }
+        .preparation {
+            background: #fff3e0;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #ff9800;
+        }
+        .time-box {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #2196f3;
+        }
+        .time-box ul {
+            margin: 10px 0;
+        }
+        .time-box li {
+            margin-bottom: 5px;
+        }
+        .notes {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #2196f3;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 25px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.6em;
+            }
+            h3 {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Balance de Nutrientes y Evaluación de Macros</h1>
+        <h2>Introducción</h2>
+        <p>Este documento explica cómo se calculan y evalúan los macronutrientes (proteínas, grasas, carbohidratos) en el plan de alimentación, así como el balance nutricional general para Andrés y Geraldyn.</p>
+        <hr>
+        <h2>Objetivos Nutricionales</h2>
+        <h3>Andrés (Hombre - 32 años, 85 kg → 70 kg)</h3>
+        <ul>
+            <li><strong>Calorías diarias:</strong> 1,650-1,900 kcal</li>
+            <li><strong>Proteínas:</strong> 160-180 g/día (2.2-2.5 g/kg peso actual)</li>
+            <li><strong>Grasas:</strong> 120-140 g/día (1.4-1.6 g/kg peso actual)</li>
+            <li><strong>Carbohidratos:</strong> 30-50 g/día (solo de verduras, mínimo para función hormonal)</li>
+        </ul>
+        <h3>Geraldyn (Mujer - 31 años, 55 kg → 47 kg)</h3>
+        <ul>
+            <li><strong>Calorías diarias:</strong> 1,200-1,300 kcal</li>
+            <li><strong>Proteínas:</strong> 100-110 g/día (1.8-2.0 g/kg peso actual)</li>
+            <li><strong>Grasas:</strong> 80-90 g/día (1.5-1.6 g/kg peso actual)</li>
+            <li><strong>Carbohidratos:</strong> 20-30 g/día (solo de verduras, mínimo para función hormonal)</li>
+        </ul>
+        <hr>
+        <h2>Distribución de Macros</h2>
+        <h3>Andrés</h3>
+        <ul>
+            <li><strong>Proteínas:</strong> 45-50% del total calórico</li>
+            <li><strong>Grasas:</strong> 50-55% del total calórico</li>
+            <li><strong>Carbohidratos:</strong> 5-10% del total calórico</li>
+        </ul>
+        <h3>Geraldyn</h3>
+        <ul>
+            <li><strong>Proteínas:</strong> 35-40% del total calórico</li>
+            <li><strong>Grasas:</strong> 40-45% del total calórico</li>
+            <li><strong>Carbohidratos:</strong> 10-15% del total calórico</li>
+        </ul>
+        <hr>
+        <h2>Cálculo de Calorías por Macronutriente</h2>
+        <h3>Valores Calóricos</h3>
+        <ul>
+            <li><strong>Proteínas:</strong> 4 kcal por gramo</li>
+            <li><strong>Grasas:</strong> 9 kcal por gramo</li>
+            <li><strong>Carbohidratos:</strong> 4 kcal por gramo</li>
+        </ul>
+        <h3>Ejemplo de Cálculo (Andrés - Día 1)</h3>
+        <ul>
+            <li><strong>Proteínas:</strong> 160g × 4 = 640 kcal</li>
+            <li><strong>Grasas:</strong> 130g × 9 = 1,170 kcal</li>
+            <li><strong>Carbohidratos:</strong> 35g × 4 = 140 kcal</li>
+            <li><strong>Total:</strong> 1,950 kcal (ajustado a 1,800 kcal en el plan)</li>
+        </ul>
+        <hr>
+        <h2>Fuentes de Macronutrientes</h2>
+        <h3>Proteínas</h3>
+        <p><strong>Fuentes principales:</strong></p>
+        <ul>
+            <li>Pollo (pechuga, muslo): ~25g proteína por 100g</li>
+            <li>Cerdo (lomo, solomillo): ~25g proteína por 100g</li>
+            <li>Atún (fresco o enlatado): ~25g proteína por 100g</li>
+            <li>Huevos: ~6g proteína por huevo</li>
+            <li>Tocino/Panceta: ~15g proteína por 100g (cocido)</li>
+            <li>Quesos: ~20-25g proteína por 100g</li>
+        </ul>
+        <p><strong>Cálculo ejemplo:</strong></p>
+        <ul>
+            <li>250g pollo = 250 × 0.25 = 62.5g proteína</li>
+            <li>4 huevos = 4 × 6 = 24g proteína</li>
+            <li>50g queso = 50 × 0.22 = 11g proteína</li>
+        </ul>
+        <h3>Grasas</h3>
+        <p><strong>Fuentes principales:</strong></p>
+        <ul>
+            <li>Aguacate: ~15g grasa por 100g</li>
+            <li>Quesos: ~20-30g grasa por 100g</li>
+            <li>Mantequilla: 100g grasa por 100g</li>
+            <li>Aceite de oliva: 100g grasa por 100ml</li>
+            <li>Tocino/Panceta: ~40g grasa por 100g (cocido)</li>
+            <li>Yema de huevo: ~5g grasa por huevo</li>
+        </ul>
+        <p><strong>Cálculo ejemplo:</strong></p>
+        <ul>
+            <li>1 aguacate (200g) = 200 × 0.15 = 30g grasa</li>
+            <li>50g queso = 50 × 0.25 = 12.5g grasa</li>
+            <li>20g mantequilla = 20g grasa</li>
+            <li>15ml aceite de oliva = 15 × 0.9 = 13.5g grasa</li>
+        </ul>
+        <h3>Carbohidratos</h3>
+        <p><strong>Fuentes principales (solo verduras):</strong></p>
+        <ul>
+            <li>Brócoli: ~7g carbohidratos por 100g</li>
+            <li>Coliflor: ~5g carbohidratos por 100g</li>
+            <li>Espinaca: ~4g carbohidratos por 100g</li>
+            <li>Pimientos: ~5g carbohidratos por 100g</li>
+            <li>Tomate: ~4g carbohidratos por 100g</li>
+            <li>Pepino: ~4g carbohidratos por 100g</li>
+            <li>Champiñones: ~3g carbohidratos por 100g</li>
+        </ul>
+        <p><strong>Cálculo ejemplo:</strong></p>
+        <ul>
+            <li>150g brócoli = 150 × 0.07 = 10.5g carbohidratos</li>
+            <li>100g pimientos = 100 × 0.05 = 5g carbohidratos</li>
+            <li>80g tomate = 80 × 0.04 = 3.2g carbohidratos</li>
+        </ul>
+        <hr>
+        <h2>Evaluación del Balance Nutricional</h2>
+        <h3>Criterios de Evaluación</h3>
+        <p>#### 1. Balance de Proteínas</p>
+        <p><strong>Objetivo:</strong> Mantener masa muscular durante el déficit calórico</p>
+        <p><strong>Evaluación:</strong></p>
+        <ul>
+            <li>✅ <strong>Óptimo:</strong> 2.2-2.5 g/kg (Andrés) o 1.8-2.0 g/kg (Geraldyn)</li>
+            <li>⚠️ <strong>Aceptable:</strong> 2.0-2.2 g/kg (Andrés) o 1.6-1.8 g/kg (Geraldyn)</li>
+            <li>❌ <strong>Insuficiente:</strong> <2.0 g/kg (Andrés) o <1.6 g/kg (Geraldyn)</li>
+        </ul>
+        <p><strong>Distribución diaria:</strong></p>
+        <ul>
+            <li>Cada comida debe contener 30-60g de proteína (Andrés) o 25-40g (Geraldyn)</li>
+            <li>Proteína distribuida en las 3 comidas principales</li>
+        </ul>
+        <p>#### 2. Balance de Grasas</p>
+        <p><strong>Objetivo:</strong> Mantener función hormonal, saciedad y absorción de vitaminas liposolubles</p>
+        <p><strong>Evaluación:</strong></p>
+        <ul>
+            <li>✅ <strong>Óptimo:</strong> 1.4-1.6 g/kg (Andrés) o 1.5-1.6 g/kg (Geraldyn)</li>
+            <li>⚠️ <strong>Aceptable:</strong> 1.2-1.4 g/kg (Andrés) o 1.3-1.5 g/kg (Geraldyn)</li>
+            <li>❌ <strong>Insuficiente:</strong> <1.2 g/kg (Andrés) o <1.3 g/kg (Geraldyn)</li>
+        </ul>
+        <p><strong>Distribución:</strong></p>
+        <ul>
+            <li>Grasas saturadas (quesos, mantequilla, carnes): 40-50% del total de grasas</li>
+            <li>Grasas monoinsaturadas (aguacate, aceite de oliva): 40-50% del total</li>
+            <li>Grasas poliinsaturadas (pescados): 10-20% del total</li>
+        </ul>
+        <p>#### 3. Balance de Carbohidratos</p>
+        <p><strong>Objetivo:</strong> Mínimo necesario para función hormonal y energía</p>
+        <p><strong>Evaluación:</strong></p>
+        <ul>
+            <li>✅ <strong>Óptimo:</strong> 30-50g/día (Andrés) o 20-30g/día (Geraldyn)</li>
+            <li>⚠️ <strong>Aceptable:</strong> 20-30g/día (Andrés) o 15-20g/día (Geraldyn)</li>
+            <li>❌ <strong>Muy bajo:</strong> <20g/día (Andrés) o <15g/día (Geraldyn) - puede afectar función hormonal</li>
+        </ul>
+        <p><strong>Fuentes:</strong></p>
+        <ul>
+            <li>Solo de verduras no almidonadas</li>
+            <li>Evitar carbohidratos refinados y azúcares</li>
+            <li>Priorizar verduras de bajo índice glucémico</li>
+        </ul>
+        <hr>
+        <h2>Índice Glucémico y Carga Glucémica</h2>
+        <h3>Estrategias para Mantener Bajo Índice Glucémico</h3>
+        <p>1. <strong>Combinación de macronutrientes:</strong></p>
+        <ul>
+            <li>Siempre combinar carbohidratos con proteínas y grasas</li>
+            <li>Las grasas y proteínas ralentizan la absorción de carbohidratos</li>
+        </ul>
+        <p>2. <strong>Orden de consumo:</strong></p>
+        <ul>
+            <li>Consumir verduras primero</li>
+            <li>Luego proteína con grasas</li>
+            <li>Esto reduce el pico de insulina</li>
+        </ul>
+        <p>3. <strong>Fibra:</strong></p>
+        <ul>
+            <li>Las verduras proporcionan fibra que ralentiza la digestión</li>
+            <li>Consumir verduras crudas o al dente</li>
+        </ul>
+        <p>4. <strong>Ácidos:</strong></p>
+        <ul>
+            <li>Vinagre, limón y otros ácidos reducen la respuesta glucémica</li>
+            <li>Incluir en aderezos</li>
+        </ul>
+        <h3>Cálculo de Carga Glucémica</h3>
+        <p><strong>Fórmula:</strong> Índice Glucémico × Carbohidratos (g) / 100</p>
+        <p><strong>Ejemplo:</strong></p>
+        <ul>
+            <li>Brócoli: IG 15, 10g carbohidratos</li>
+            <li>Carga Glucémica = 15 × 10 / 100 = 1.5 (muy baja)</li>
+        </ul>
+        <p><strong>Evaluación:</strong></p>
+        <ul>
+            <li>✅ <strong>Baja:</strong> <10</li>
+            <li>⚠️ <strong>Media:</strong> 10-20</li>
+            <li>❌ <strong>Alta:</strong> >20</li>
+        </ul>
+        <hr>
+        <h2>Micronutrientes Críticos</h2>
+        <h3>Para Andrés (Hombre)</h3>
+        <ul>
+            <li><strong>Magnesio:</strong> 400-500 mg/día (verduras verdes, nueces)</li>
+            <li><strong>Zinc:</strong> 11 mg/día (carnes, huevos)</li>
+            <li><strong>Vitamina D:</strong> 1,000-2,000 UI/día (pescados, suplemento)</li>
+            <li><strong>Omega-3:</strong> 2-3 g/día (pescados, suplemento)</li>
+            <li><strong>Hierro:</strong> 8 mg/día (carnes rojas, pollo)</li>
+        </ul>
+        <h3>Para Geraldyn (Mujer - Preconcepción)</h3>
+        <ul>
+            <li><strong>Ácido fólico:</strong> 400-800 mcg/día (verduras verdes, suplemento)</li>
+            <li><strong>Hierro:</strong> 18 mg/día (carnes, espinaca)</li>
+            <li><strong>Omega-3:</strong> 1-2 g/día (pescados, suplemento)</li>
+            <li><strong>Vitamina D:</strong> 1,000-2,000 UI/día (pescados, suplemento)</li>
+            <li><strong>Zinc:</strong> 8-11 mg/día (carnes, huevos)</li>
+            <li><strong>Yodo:</strong> 150 mcg/día (pescados, sal yodada)</li>
+            <li><strong>Selenio:</strong> 55 mcg/día (pescados, huevos)</li>
+        </ul>
+        <hr>
+        <h2>Evaluación Semanal del Balance</h2>
+        <h3>Métricas a Monitorear</h3>
+        <p>1. <strong>Peso corporal:</strong></p>
+        <ul>
+            <li>Pesar semanalmente (misma hora, ayunas)</li>
+            <li>Objetivo: 0.5-1 kg/semana de pérdida (Andrés), 0.25-0.5 kg/semana (Geraldyn)</li>
+        </ul>
+        <p>2. <strong>Composición corporal:</strong></p>
+        <ul>
+            <li>Medir circunferencias (cintura, cadera, brazos)</li>
+            <li>Fotografías de progreso</li>
+            <li>Si es posible: análisis de composición corporal</li>
+        </ul>
+        <p>3. <strong>Niveles de energía:</strong></p>
+        <ul>
+            <li>Monitorear energía durante el día</li>
+            <li>Evaluar rendimiento en entrenamiento (Andrés)</li>
+        </ul>
+        <p>4. <strong>Síntomas:</strong></p>
+        <ul>
+            <li>Fatiga extrema</li>
+            <li>Irritabilidad</li>
+            <li>Alteraciones del sueño</li>
+            <li>Para Geraldyn: regularidad del ciclo menstrual</li>
+        </ul>
+        <h3>Ajustes Según Resultados</h3>
+        <p><strong>Si la pérdida es muy lenta:</strong></p>
+        <ul>
+            <li>Reducir calorías en 100-200 kcal/día</li>
+            <li>Aumentar actividad física</li>
+            <li>Revisar porciones</li>
+        </ul>
+        <p><strong>Si la pérdida es muy rápida (>1.5 kg/semana):</strong></p>
+        <ul>
+            <li>Aumentar calorías en 100-200 kcal/día</li>
+            <li>Asegurar suficiente proteína para preservar músculo</li>
+        </ul>
+        <p><strong>Si hay fatiga extrema:</strong></p>
+        <ul>
+            <li>Aumentar grasas (aguacate, mantequilla)</li>
+            <li>Revisar si carbohidratos son suficientes</li>
+            <li>Evaluar hidratación y electrolitos</li>
+        </ul>
+        <p><strong>Si hay pérdida de músculo (Andrés):</strong></p>
+        <ul>
+            <li>Aumentar proteína a 2.5-3.0 g/kg</li>
+            <li>Revisar entrenamiento de fuerza</li>
+            <li>Asegurar descanso adecuado</li>
+        </ul>
+        <p><strong>Si hay alteraciones hormonales (Geraldyn):</strong></p>
+        <ul>
+            <li>Aumentar carbohidratos a 50-80 g/día</li>
+            <li>Reducir intensidad del ayuno intermitente</li>
+            <li>Consultar con médico si persiste</li>
+        </ul>
+        <hr>
+        <h2>Ratio de Porciones</h2>
+        <h3>Sistema de Equivalencia</h3>
+        <ul>
+            <li><strong>Geraldyn consume 65-70% de las porciones de Andrés</strong></li>
+        </ul>
+        <p><strong>Ejemplos:</strong></p>
+        <ul>
+            <li>Andrés: 250g pollo → Geraldyn: 160g pollo (64%)</li>
+            <li>Andrés: 1 aguacate → Geraldyn: 1/2 aguacate (50%)</li>
+            <li>Andrés: 50g queso → Geraldyn: 30g queso (60%)</li>
+            <li>Andrés: 400g ensalada → Geraldyn: 280g ensalada (70%)</li>
+        </ul>
+        <h3>Ajustes de Calorías</h3>
+        <p>Si Geraldyn queda por debajo de 1,250 kcal, agregar:</p>
+        <ul>
+            <li>1/4 aguacate extra (+80 kcal)</li>
+            <li>20-30g queso extra (+80-120 kcal)</li>
+            <li>10-15ml aceite de oliva extra (+90-135 kcal)</li>
+        </ul>
+        <hr>
+        <h2>Evaluación del Balance Hormonal</h2>
+        <h3>Señales de Desbalance</h3>
+        <p><strong>Para ambos:</strong></p>
+        <ul>
+            <li>Fatiga extrema</li>
+            <li>Irritabilidad</li>
+            <li>Alteraciones del sueño</li>
+            <li>Dificultad para concentrarse</li>
+        </ul>
+        <p><strong>Para Geraldyn específicamente:</strong></p>
+        <ul>
+            <li>Ciclos menstruales irregulares</li>
+            <li>Amenorrea (ausencia de menstruación)</li>
+            <li>Cambios de humor extremos</li>
+        </ul>
+        <h3>Acciones Correctivas</h3>
+        <p>1. <strong>Aumentar carbohidratos:</strong></p>
+        <ul>
+            <li>Añadir 20-30g más de verduras</li>
+            <li>Incluir pequeñas cantidades de tubérculos (batata)</li>
+        </ul>
+        <p>2. <strong>Ajustar ayuno intermitente:</strong></p>
+        <ul>
+            <li>Reducir ventana de ayuno (de 16:8 a 14:10)</li>
+            <li>Flexibilizar horarios según necesidad</li>
+        </ul>
+        <p>3. <strong>Aumentar grasas:</strong></p>
+        <ul>
+            <li>Añadir más aguacate o mantequilla</li>
+            <li>Incluir más pescados grasos</li>
+        </ul>
+        <p>4. <strong>Consultar profesional:</strong></p>
+        <ul>
+            <li>Si los síntomas persisten, consultar con médico o nutricionista</li>
+        </ul>
+        <hr>
+        <h2>Resumen de Evaluación Diaria</h2>
+        <h3>Checklist Diario</h3>
+        <p><strong>Andrés:</strong></p>
+        <ul>
+            <li>[ ] Proteínas: 160-180g ✓</li>
+            <li>[ ] Grasas: 120-140g ✓</li>
+            <li>[ ] Carbohidratos: 30-50g ✓</li>
+            <li>[ ] Calorías: 1,650-1,900 kcal ✓</li>
+            <li>[ ] 3 comidas principales ✓</li>
+            <li>[ ] Hidratación: 2.5-3L agua ✓</li>
+        </ul>
+        <p><strong>Geraldyn:</strong></p>
+        <ul>
+            <li>[ ] Proteínas: 100-110g ✓</li>
+            <li>[ ] Grasas: 80-90g ✓</li>
+            <li>[ ] Carbohidratos: 20-30g ✓</li>
+            <li>[ ] Calorías: 1,200-1,300 kcal ✓</li>
+            <li>[ ] 3 comidas principales ✓</li>
+            <li>[ ] Hidratación: 2-2.5L agua ✓</li>
+        </ul>
+        <hr>
+        <h2>Notas Finales</h2>
+        <ul>
+            <li>Este plan está diseñado para mantener bajo índice glucémico y preservar masa muscular.</li>
+            <li>Los ajustes deben hacerse gradualmente y monitoreando la respuesta del cuerpo.</li>
+            <li>La consistencia es más importante que la perfección.</li>
+            <li>Si hay dudas o síntomas persistentes, consultar con un profesional de la salud.</li>
+        </ul>
+        <hr>
+        <h2>Referencias de Valores Nutricionales</h2>
+        <p>Los valores nutricionales utilizados en este plan se basan en:</p>
+        <ul>
+            <li>USDA FoodData Central</li>
+            <li>Tablas nutricionales estándar</li>
+            <li>Ajustes por cocción y pérdidas de nutrientes</li>
+        </ul>
+        <p><strong>Nota:</strong> Los valores pueden variar ligeramente según la marca y el método de preparación. Se recomienda usar una báscula de cocina para mayor precisión.</p>
+    </div>
+</body>
+</html>
